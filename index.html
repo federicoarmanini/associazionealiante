@@ -11,12 +11,11 @@
   <meta property="og:locale" content="it_IT">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Associazione L'Aliante – Bologna">
-  <meta property="og:description" content="Autonomia e dignità per le persone con disabilità: tempo libero, musica, movimento, teatro e arte terapia a Bologna.">
+  <meta property="og:description" content="L'Associazione L'Aliante si occupa delle autonomie e della dignità di persone con disabilità, con attività di tempo libero, musicali, motorie, ricreative.">
   <meta property="og:url" content="https://www.associazione-aliante.it/">
   <meta property="og:site_name" content="Associazione L'Aliante">
   <meta property="og:image" content="https://www.associazione-aliante.it/wp-content/uploads/2018/11/attivita-home.jpg">
   <meta name="twitter:card" content="summary_large_image">
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,215 +48,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Corben:wght@400;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --notte: #16324F;      /* testo, header */
-      --notte-2: #24486D;
-      --cielo: #DCEBF2;      /* fondi chiari */
-      --cielo-2: #EEF5F9;
-      --rosso: #B23A2E;      /* azioni, sostegno */
-      --rosso-scuro: #8F2C22;
-      --sole: #F2B83B;       /* focus, dettagli */
-      --bianco: #FFFFFF;
-      --grigio: #4A5B6C;
-
-      --display: "Corben", Georgia, serif;
-      --testo: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
-
-      --max: 72rem;
-      --gutter: clamp(1rem, 4vw, 2.5rem);
-      --r-s: 6px;
-      --r-l: 18px;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
-
-    body {
-      margin: 0;
-      font-family: var(--testo);
-      font-size: 1.125rem;
-      line-height: 1.6;
-      color: var(--notte);
-      background: var(--bianco);
-    }
-    img { max-width: 100%; height: auto; display: block; }
-    a { color: var(--notte); text-decoration-thickness: 1px; text-underline-offset: .18em; }
-    a:hover { color: var(--rosso); }
-    :focus-visible { outline: 3px solid var(--sole); outline-offset: 3px; border-radius: 2px; }
-
-    h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.2; margin: 0 0 .5em; }
-    h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem); }
-    h3 { font-size: 1.35rem; }
-    p { margin: 0 0 1em; max-width: 65ch; }
-
-    .wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
-
-    .salta {
-      position: absolute; left: 1rem; top: -4rem; z-index: 100;
-      background: var(--sole); color: var(--notte); padding: .6rem 1rem; border-radius: var(--r-s); font-weight: 700;
-    }
-    .salta:focus { top: 1rem; }
-
-    /* ---------- Header ---------- */
-    .testata { background: var(--bianco); border-bottom: 1px solid var(--cielo); position: sticky; top: 0; z-index: 50; }
-    .testata .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.5rem; }
-    .marchio { display: flex; align-items: center; gap: .75rem; text-decoration: none; }
-    .marchio img { height: 3rem; width: auto; }
-    .marchio span { font-family: var(--display); font-size: 1.15rem; line-height: 1.1; }
-
-    .menu-btn {
-      display: none; align-items: center; gap: .5rem;
-      font: 700 1rem var(--testo); color: var(--notte);
-      background: var(--cielo-2); border: 1px solid var(--cielo); border-radius: var(--r-s); padding: .55rem .9rem; cursor: pointer;
-    }
-    .menu-btn svg { width: 1.25rem; height: 1.25rem; }
-
-    .nav > ul { list-style: none; margin: 0; padding: 0; display: flex; gap: .25rem; align-items: center; }
-    .nav li { position: relative; }
-    .nav a, .nav button.voce {
-      display: flex; align-items: center; gap: .3rem;
-      font: 400 1rem var(--testo); color: var(--notte); text-decoration: none;
-      background: none; border: 0; padding: .6rem .7rem; border-radius: var(--r-s); cursor: pointer;
-    }
-    .nav a:hover, .nav button.voce:hover, .nav button.voce[aria-expanded="true"] { background: var(--cielo-2); color: var(--notte); }
-    .nav button.voce svg { width: .8rem; height: .8rem; transition: transform .15s; }
-    .nav button.voce[aria-expanded="true"] svg { transform: rotate(180deg); }
-    .nav .sotto {
-      list-style: none; margin: 0; padding: .4rem;
-      position: absolute; top: calc(100% + .25rem); left: 0; min-width: 16rem;
-      background: var(--bianco); border: 1px solid var(--cielo); border-radius: var(--r-s);
-      box-shadow: 0 10px 30px -12px rgba(22, 50, 79, .35);
-    }
-    .nav .sotto[hidden] { display: none; }
-    .nav .sotto a { padding: .5rem .7rem; }
-    .nav .dona { background: var(--rosso); color: var(--bianco); font-weight: 700; margin-left: .35rem; padding-inline: 1rem; }
-    .nav .dona:hover { background: var(--rosso-scuro); color: var(--bianco); }
-
-    @media (max-width: 62rem) {
-      .menu-btn { display: inline-flex; }
-      .nav { display: none; position: absolute; inset: 100% 0 auto 0; background: var(--bianco); border-bottom: 1px solid var(--cielo); max-height: calc(100vh - 4.5rem); overflow-y: auto; }
-      .nav.aperto { display: block; }
-      .nav > ul { flex-direction: column; align-items: stretch; padding: .5rem var(--gutter) 1.25rem; }
-      .nav a, .nav button.voce { width: 100%; justify-content: space-between; padding: .8rem .5rem; font-size: 1.1rem; }
-      .nav .sotto { position: static; box-shadow: none; border: 0; border-left: 3px solid var(--cielo); border-radius: 0; margin: 0 0 .5rem .5rem; }
-      .nav .dona { margin: .75rem 0 0; justify-content: center; }
-    }
-
-    /* ---------- Hero ---------- */
-    .hero { background: var(--cielo); position: relative; overflow: hidden; }
-    .hero .wrap { padding-block: clamp(3rem, 8vw, 6rem) clamp(3.5rem, 9vw, 7rem); position: relative; z-index: 1; }
-    .hero h1 {
-      font-size: clamp(2.2rem, 1.3rem + 4.2vw, 4.4rem);
-      line-height: 1.05; letter-spacing: -.01em; max-width: 14ch; margin-bottom: .4em;
-    }
-    .hero p { font-size: clamp(1.1rem, 1rem + .4vw, 1.3rem); max-width: 40ch; color: var(--notte-2); }
-    .volo { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-    .volo path { fill: none; stroke: var(--bianco); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 2 12; }
-    .volo .scia { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: traccia 2.6s .3s ease-out forwards; stroke: var(--notte); stroke-width: 2; opacity: .18; }
-    .volo .ala { fill: var(--notte); stroke: none; }
-    @keyframes traccia { to { stroke-dashoffset: 0; } }
-
-    .azioni { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
-    .btn {
-      display: inline-flex; align-items: center; gap: .5rem;
-      font: 700 1.05rem var(--testo); text-decoration: none;
-      padding: .85rem 1.35rem; border-radius: 999px; border: 2px solid transparent; cursor: pointer;
-    }
-    .btn-rosso { background: var(--rosso); color: var(--bianco); }
-    .btn-rosso:hover { background: var(--rosso-scuro); color: var(--bianco); }
-    .btn-linea { border-color: var(--notte); color: var(--notte); background: transparent; }
-    .btn-linea:hover { background: var(--notte); color: var(--bianco); }
-
-    /* ---------- In evidenza (banner) ---------- */
-    .evidenza { margin-top: clamp(-4.5rem, -6vw, -2.5rem); position: relative; z-index: 2; }
-    .giostra { position: relative; border-radius: var(--r-l); overflow: hidden; background: var(--notte); box-shadow: 0 20px 50px -25px rgba(22, 50, 79, .6); }
-    .giostra ul { list-style: none; margin: 0; padding: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
-    .giostra ul::-webkit-scrollbar { display: none; }
-    .giostra li { flex: 0 0 100%; scroll-snap-align: start; }
-    .giostra a { display: block; aspect-ratio: 1170 / 399; background: var(--notte-2); }
-    .giostra img { width: 100%; height: 100%; object-fit: cover; }
-    .giostra-ctrl { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: .9rem; }
-    .giostra-titolo { font-weight: 700; margin: 0; }
-    .giostra-titolo a { text-decoration: none; }
-    .giostra-titolo a:hover { text-decoration: underline; }
-    .frecce { display: flex; gap: .5rem; flex-shrink: 0; align-items: center; }
-    .frecce .conta { font-size: .95rem; color: var(--grigio); margin-right: .35rem; font-variant-numeric: tabular-nums; }
-    .frecce button {
-      width: 2.75rem; height: 2.75rem; border-radius: 50%;
-      border: 1px solid var(--cielo); background: var(--bianco); color: var(--notte); cursor: pointer;
-      display: grid; place-items: center;
-    }
-    .frecce button:hover { background: var(--cielo-2); }
-    .frecce svg { width: 1.1rem; height: 1.1rem; }
-
-    /* ---------- Sezioni ---------- */
-    section { padding-block: clamp(3rem, 7vw, 5.5rem); }
-    .intesta { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.75rem; }
-    .intesta h2 { margin: 0; }
-
-    /* News */
-    .news { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); }
-    .notizia { display: grid; grid-template-columns: 9rem 1fr; gap: 1.25rem; align-items: start; }
-    .notizia img { width: 9rem; aspect-ratio: 212 / 141; object-fit: cover; border-radius: var(--r-s); background: var(--cielo); }
-    .notizia h3 { font-size: 1.25rem; margin-bottom: .35rem; }
-    .notizia h3 a { text-decoration: none; }
-    .notizia h3 a:hover { text-decoration: underline; }
-    .notizia p { margin: 0; color: var(--grigio); font-size: 1.05rem; }
-    @media (max-width: 30rem) { .notizia { grid-template-columns: 1fr; } .notizia img { width: 100%; } }
-
-    /* Chi siamo / attività / sogno */
-    .tre { background: var(--cielo-2); }
-    .tre-griglia { display: grid; gap: clamp(1.5rem, 3vw, 2.5rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
-    .pilastro img { width: 100%; aspect-ratio: 309 / 104; object-fit: cover; border-radius: var(--r-s); background: var(--cielo); margin-bottom: 1.1rem; }
-    .pilastro p { font-size: 1.05rem; }
-    .pilastro .attivita { list-style: none; margin: 0 0 1rem; padding: 0; border-top: 1px solid var(--cielo); }
-    .pilastro .attivita li { border-bottom: 1px solid var(--cielo); }
-    .pilastro .attivita a { display: block; padding: .5rem 0; text-decoration: none; }
-    .pilastro .attivita a:hover { text-decoration: underline; }
-    .leggi { font-weight: 700; }
-    .pilastro h2 { font-size: 1.5rem; }
-    .sostieni .altri { margin-top: 1.25rem; }
-    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-
-    /* Sostienici */
-    .sostieni { background: var(--notte); color: var(--bianco); }
-    .sostieni a { color: var(--bianco); }
-    .sostieni h2 { color: var(--bianco); max-width: 20ch; }
-    .sostieni-griglia { display: grid; gap: clamp(2rem, 4vw, 3.5rem); grid-template-columns: 1.1fr 1fr; align-items: start; }
-    @media (max-width: 52rem) { .sostieni-griglia { grid-template-columns: 1fr; } }
-    .sostieni .lead { color: var(--cielo); font-size: 1.15rem; }
-    .cinque { background: var(--bianco); color: var(--notte); border-radius: var(--r-l); padding: clamp(1.25rem, 3vw, 2rem); }
-    .cinque h3 { margin-bottom: .25rem; }
-    .cinque p { font-size: 1.02rem; color: var(--grigio); }
-    .cinque dl { margin: 0; }
-    .dato { display: flex; align-items: center; justify-content: space-between; gap: .75rem; flex-wrap: wrap; border-top: 1px solid var(--cielo); padding-block: .85rem; }
-    .dato:last-of-type { border-bottom: 1px solid var(--cielo); }
-    .dato dt { font-size: .95rem; color: var(--grigio); width: 100%; margin: 0; }
-    .dato dd { flex: 1 1 auto; min-width: 0; margin: 0; font-size: 1rem; font-weight: 700; letter-spacing: .01em; overflow-wrap: anywhere; }
-    .dato .cf { font-family: var(--display); font-size: 1.6rem; color: var(--rosso); letter-spacing: .04em; }
-    .copia {
-      font: 700 .9rem var(--testo); color: var(--notte); background: var(--cielo-2);
-      border: 1px solid var(--cielo); border-radius: 999px; padding: .4rem .85rem; cursor: pointer; min-width: 5.5rem;
-    }
-    .copia:hover { background: var(--cielo); }
-    .copia[data-fatto] { background: var(--notte); color: var(--bianco); border-color: var(--notte); }
-    .sostieni .btn-rosso { margin-top: 1.25rem; }
-
-    /* Footer */
-    footer { background: var(--cielo); padding-block: 2.5rem; font-size: 1rem; }
-    .piede { display: grid; gap: 1.5rem 2rem; grid-template-columns: 2fr 1fr 1fr; }
-    @media (max-width: 52rem) { .piede { grid-template-columns: 1fr; } }
-    footer h2 { font-size: 1.15rem; margin-bottom: .5rem; }
-    footer p, footer ul { margin: 0; }
-    footer ul { list-style: none; padding: 0; }
-    footer li { margin-bottom: .3rem; }
-    .fb { display: inline-flex; align-items: center; gap: .5rem; }
-    .fb svg { width: 1.3rem; height: 1.3rem; }
-    .sottopiede { max-width: none; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid rgba(22, 50, 79, .15); color: var(--grigio); font-size: .95rem; }
-  </style>
+  <link rel="stylesheet" href="/assets/stile.css">
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -268,7 +59,7 @@
 
   <header class="testata">
     <div class="wrap">
-      <a class="marchio" href="https://www.associazione-aliante.it/" rel="home">
+      <a class="marchio" href="/" rel="home">
         <img src="https://www.associazione-aliante.it/wp-content/uploads/2024/03/Aliante-25-logo.jpg" alt="" width="144" height="48">
         <span>Associazione<br>L'Aliante</span>
       </a>
@@ -283,36 +74,36 @@
           <li>
             <button class="voce" type="button" aria-expanded="false" aria-controls="sm-chi">Chi siamo <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
             <ul class="sotto" id="sm-chi" hidden>
-              <li><a href="https://www.associazione-aliante.it/chi-siamo/">L'associazione</a></li>
-              <li><a href="https://www.associazione-aliante.it/chi-siamo/il-nome-la-storia/">Il nome, la storia</a></li>
-              <li><a href="https://www.associazione-aliante.it/chi-siamo/il-volontariato/">Il volontariato</a></li>
-              <li><a href="https://www.associazione-aliante.it/chi-siamo/consulenza-legale/">Consulenza legale</a></li>
-              <li><a href="https://www.associazione-aliante.it/amministrazione-trasparente/">Amministrazione trasparente</a></li>
+                <li><a href="/chi-siamo/">L'associazione</a></li>
+                <li><a href="/chi-siamo/il-nome-la-storia/">Il nome, la storia</a></li>
+                <li><a href="/chi-siamo/il-volontariato/">Il volontariato</a></li>
+                <li><a href="/chi-siamo/consulenza-legale/">Consulenza legale</a></li>
+                <li><a href="/amministrazione-trasparente/">Amministrazione trasparente</a></li>
             </ul>
           </li>
           <li>
             <button class="voce" type="button" aria-expanded="false" aria-controls="sm-att">Attività <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
             <ul class="sotto" id="sm-att" hidden>
-              <li><a href="https://www.associazione-aliante.it/attivita/">Tutte le attività</a></li>
-              <li><a href="https://www.associazione-aliante.it/attivita/giornate-al-provvidone/">Giornate al Provvidone</a></li>
-              <li><a href="https://www.associazione-aliante.it/attivita/attivita-ed-uscite-nel-tempo-libero/">Attività ed uscite nel tempo libero</a></li>
-              <li><a href="https://www.associazione-aliante.it/attivita/palestra-alle-scuole-salvemini/">Palestra alle scuole Salvemini</a></li>
-              <li><a href="https://www.associazione-aliante.it/attivita/attivita-teatrale/">Attività teatrale</a></li>
-              <li><a href="https://www.associazione-aliante.it/attivita/arte-terapia-nel-laboratorio-di-via-andreini/">Arte terapia in via Andreini</a></li>
-              <li><a href="https://www.associazione-aliante.it/attivita/weekend-e-vacanze/">Weekend e vacanze</a></li>
+                <li><a href="/attivita/">Tutte le attività</a></li>
+                <li><a href="/attivita/giornate-al-provvidone/">Giornate al Provvidone</a></li>
+                <li><a href="/attivita/attivita-ed-uscite-nel-tempo-libero/">Attività ed uscite nel tempo libero</a></li>
+                <li><a href="/attivita/palestra-alle-scuole-salvemini/">Palestra alle scuole Salvemini</a></li>
+                <li><a href="/attivita/attivita-teatrale/">Attività teatrale</a></li>
+                <li><a href="/attivita/arte-terapia-nel-laboratorio-di-via-andreini/">Arte terapia in via Andreini</a></li>
+                <li><a href="/attivita/weekend-e-vacanze/">Weekend e vacanze</a></li>
             </ul>
           </li>
-          <li><a href="https://www.associazione-aliante.it/category/eventi/">Eventi</a></li>
+          <li><a href="/category/eventi/">Eventi</a></li>
           <li>
             <button class="voce" type="button" aria-expanded="false" aria-controls="sm-news">News <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
             <ul class="sotto" id="sm-news" hidden>
-              <li><a href="https://www.associazione-aliante.it/category/news/">Tutte le news</a></li>
-              <li><a href="https://www.associazione-aliante.it/i-notiziari-di-aliante/">I Notiziari di Aliante</a></li>
+                <li><a href="/category/news/">Tutte le news</a></li>
+                <li><a href="/i-notiziari-di-aliante/">I Notiziari di Aliante</a></li>
             </ul>
           </li>
-          <li><a href="https://www.associazione-aliante.it/amici/">Amici</a></li>
-          <li><a href="https://www.associazione-aliante.it/contatti/">Contatti</a></li>
-          <li><a class="dona" href="https://www.associazione-aliante.it/sostienici-2/">Sostienici</a></li>
+          <li><a href="/amici/">Amici</a></li>
+          <li><a href="/contatti/">Contatti</a></li>
+          <li><a class="dona" href="/sostienici-2/">Sostienici</a></li>
         </ul>
       </nav>
     </div>
@@ -333,8 +124,8 @@
         <h1>Tempo libero, musica, movimento e teatro, insieme.</h1>
         <p>L'Aliante è un'associazione di volontariato nata da genitori di giovani con disabilità. Da Bologna lavoriamo per la loro autonomia e la loro dignità, ogni settimana.</p>
         <div class="azioni">
-          <a class="btn btn-rosso" href="https://www.associazione-aliante.it/sostienici-2/dona-ora/">Fai una donazione</a>
-          <a class="btn btn-linea" href="https://www.associazione-aliante.it/chi-siamo/il-volontariato/">Diventa volontario</a>
+          <a class="btn btn-rosso" href="/sostienici-2/dona-ora/">Fai una donazione</a>
+          <a class="btn btn-linea" href="/chi-siamo/il-volontariato/">Diventa volontario</a>
         </div>
       </div>
     </div>
@@ -343,25 +134,25 @@
       <h2 class="sr-only" id="evidenza-titolo">In evidenza</h2>
       <div class="giostra" role="region" aria-roledescription="carosello" aria-labelledby="evidenza-titolo">
         <ul id="slides">
-          <li data-titolo="Una serata insieme, aspettando il Natale" data-href="https://www.associazione-aliante.it/una-serata-insieme-aspettando-il-natale/">
-            <a href="https://www.associazione-aliante.it/una-serata-insieme-aspettando-il-natale/"><img src="https://www.associazione-aliante.it/wp-content/uploads/2026/11/Natale-2026.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2026/11/Natale-2026-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2026/11/Natale-2026-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2026/11/Natale-2026.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="Una serata insieme, aspettando il Natale"></a>
+          <li data-titolo="Una serata insieme, aspettando il Natale" data-href="/una-serata-insieme-aspettando-il-natale/">
+            <a href="/una-serata-insieme-aspettando-il-natale/"><img src="https://www.associazione-aliante.it/wp-content/uploads/2026/11/Natale-2026.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2026/11/Natale-2026-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2026/11/Natale-2026-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2026/11/Natale-2026.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="Una serata insieme, aspettando il Natale"></a>
           </li>
-          <li data-titolo="L'edizione autunnale del mercatino di Aliante" data-href="https://www.associazione-aliante.it/ledizione-autunnale-del-mercatino-di-aliante/">
-            <a href="https://www.associazione-aliante.it/ledizione-autunnale-del-mercatino-di-aliante/"><img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2026/09/Mercato-Teatini-home.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2026/09/Mercato-Teatini-home-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2026/09/Mercato-Teatini-home-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2026/09/Mercato-Teatini-home.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="Mercatino di Aliante all'Oratorio dei Teatini, settembre 2026"></a>
+          <li data-titolo="L'edizione autunnale del mercatino di Aliante" data-href="/ledizione-autunnale-del-mercatino-di-aliante/">
+            <a href="/ledizione-autunnale-del-mercatino-di-aliante/"><img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2026/09/Mercato-Teatini-home.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2026/09/Mercato-Teatini-home-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2026/09/Mercato-Teatini-home-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2026/09/Mercato-Teatini-home.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="Mercatino di Aliante all'Oratorio dei Teatini, settembre 2026"></a>
           </li>
-          <li data-titolo="Dona il tuo 5x1000 all'Aliante" data-href="https://www.associazione-aliante.it/sostienici-2/">
-            <a href="https://www.associazione-aliante.it/sostienici-2/"><img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2021/03/5xmille-banner.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2021/03/5xmille-banner-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2021/03/5xmille-banner-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2021/03/5xmille-banner.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="Dona il tuo 5x1000 all'associazione L'Aliante"></a>
+          <li data-titolo="Dona il tuo 5x1000 all'Aliante" data-href="/sostienici-2/">
+            <a href="/sostienici-2/"><img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2021/03/5xmille-banner.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2021/03/5xmille-banner-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2021/03/5xmille-banner-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2021/03/5xmille-banner.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="Dona il tuo 5x1000 all'associazione L'Aliante"></a>
           </li>
-          <li data-titolo="Arte Libera, la mostra fotografica" data-href="https://www.associazione-aliante.it/arte-libera-la-mostra-fotografica/">
-            <a href="https://www.associazione-aliante.it/arte-libera-la-mostra-fotografica/"><img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2025/11/Arte-libera.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2025/11/Arte-libera-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2025/11/Arte-libera-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2025/11/Arte-libera.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="Mostra fotografica Arte Libera"></a>
+          <li data-titolo="Arte Libera, la mostra fotografica" data-href="/arte-libera-la-mostra-fotografica/">
+            <a href="/arte-libera-la-mostra-fotografica/"><img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2025/11/Arte-libera.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2025/11/Arte-libera-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2025/11/Arte-libera-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2025/11/Arte-libera.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="Mostra fotografica Arte Libera"></a>
           </li>
-          <li data-titolo="In ricordo di una donna speciale: Liana Baroni, il nostro presidente" data-href="https://www.associazione-aliante.it/in-ricordo-di-una-donna-speciale-liana-baroni-il-nostro-presidente/">
-            <a href="https://www.associazione-aliante.it/in-ricordo-di-una-donna-speciale-liana-baroni-il-nostro-presidente/"><img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2021/12/Liana.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2021/12/Liana-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2021/12/Liana-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2021/12/Liana.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="In ricordo di Liana Baroni, presidente dell'associazione"></a>
+          <li data-titolo="In ricordo di una donna speciale: Liana Baroni, il nostro presidente" data-href="/in-ricordo-di-una-donna-speciale-liana-baroni-il-nostro-presidente/">
+            <a href="/in-ricordo-di-una-donna-speciale-liana-baroni-il-nostro-presidente/"><img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2021/12/Liana.jpg" srcset="https://www.associazione-aliante.it/wp-content/uploads/2021/12/Liana-768x262.jpg 768w, https://www.associazione-aliante.it/wp-content/uploads/2021/12/Liana-1024x349.jpg 1024w, https://www.associazione-aliante.it/wp-content/uploads/2021/12/Liana.jpg 1170w" sizes="(max-width: 72rem) 100vw, 1170px" width="1170" height="399" alt="In ricordo di Liana Baroni, presidente dell'associazione"></a>
           </li>
         </ul>
       </div>
       <div class="giostra-ctrl">
-        <p class="giostra-titolo" aria-live="polite"><a id="slide-titolo" href="https://www.associazione-aliante.it/una-serata-insieme-aspettando-il-natale/">Una serata insieme, aspettando il Natale</a></p>
+        <p class="giostra-titolo" aria-live="polite"><a id="slide-titolo" href="/una-serata-insieme-aspettando-il-natale/">Una serata insieme, aspettando il Natale</a></p>
         <div class="frecce">
           <span class="conta" id="slide-conta">1 di 5</span>
           <button type="button" id="prec" aria-label="Notizia precedente"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
@@ -374,20 +165,20 @@
       <div class="wrap">
         <div class="intesta">
           <h2 id="news-titolo">News dall'Aliante</h2>
-          <a class="leggi" href="https://www.associazione-aliante.it/category/news/">Tutte le news</a>
+          <a class="leggi" href="/category/news/">Tutte le news</a>
         </div>
         <div class="news">
           <article class="notizia">
             <img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2026/11/Natale-2026-212x141.jpg" width="212" height="141" alt="">
             <div>
-              <h3><a href="https://www.associazione-aliante.it/una-serata-insieme-aspettando-il-natale/">Una serata insieme, aspettando il Natale!</a></h3>
+              <h3><a href="/una-serata-insieme-aspettando-il-natale/">Una serata insieme, aspettando il Natale!</a></h3>
               <p>Il Natale si avvicina e anche quest'anno abbiamo voglia di festeggiarlo con voi! Vi aspettiamo sabato 28 novembre…</p>
             </div>
           </article>
           <article class="notizia">
             <img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2026/09/Mercato-Teatini-home-212x141.jpg" width="212" height="141" alt="">
             <div>
-              <h3><a href="https://www.associazione-aliante.it/ledizione-autunnale-del-mercatino-di-aliante/">L'edizione autunnale del mercatino di Aliante</a></h3>
+              <h3><a href="/ledizione-autunnale-del-mercatino-di-aliante/">L'edizione autunnale del mercatino di Aliante</a></h3>
               <p>Come sempre, a settembre torna l'appuntamento all'Oratorio dei Teatini con il mercatino di Aliante: dal 9 al 20 settembre potrete trovare vestiti…</p>
             </div>
           </article>
@@ -401,26 +192,26 @@
           <img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2018/11/evidenza.jpg" width="309" height="104" alt="">
           <h2>Chi siamo</h2>
           <p>L'Aliante è un'associazione libera, apartitica, senza scopo di lucro e aperta a tutti, fondata da genitori di giovani e adulti con disabilità.</p>
-          <a class="leggi" href="https://www.associazione-aliante.it/chi-siamo/">Leggi chi siamo</a>
+          <a class="leggi" href="/chi-siamo/">Leggi chi siamo</a>
         </div>
         <div class="pilastro">
           <img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2018/11/attivita-home.jpg" width="309" height="104" alt="">
           <h2>Le attività</h2>
           <p>Il nostro obiettivo è favorire l'inclusione dei ragazzi con disabilità nella società. Ecco cosa facciamo insieme:</p>
           <ul class="attivita">
-            <li><a href="https://www.associazione-aliante.it/attivita/giornate-al-provvidone/">Giornate al Provvidone</a></li>
-            <li><a href="https://www.associazione-aliante.it/attivita/attivita-ed-uscite-nel-tempo-libero/">Uscite nel tempo libero</a></li>
-            <li><a href="https://www.associazione-aliante.it/attivita/palestra-alle-scuole-salvemini/">Palestra alle scuole Salvemini</a></li>
-            <li><a href="https://www.associazione-aliante.it/attivita/attivita-teatrale/">Teatro</a></li>
-            <li><a href="https://www.associazione-aliante.it/attivita/arte-terapia-nel-laboratorio-di-via-andreini/">Arte terapia in via Andreini</a></li>
-            <li><a href="https://www.associazione-aliante.it/attivita/weekend-e-vacanze/">Weekend e vacanze</a></li>
+            <li><a href="/attivita/giornate-al-provvidone/">Giornate al Provvidone</a></li>
+            <li><a href="/attivita/attivita-ed-uscite-nel-tempo-libero/">Uscite nel tempo libero</a></li>
+            <li><a href="/attivita/palestra-alle-scuole-salvemini/">Palestra alle scuole Salvemini</a></li>
+            <li><a href="/attivita/attivita-teatrale/">Teatro</a></li>
+            <li><a href="/attivita/arte-terapia-nel-laboratorio-di-via-andreini/">Arte terapia in via Andreini</a></li>
+            <li><a href="/attivita/weekend-e-vacanze/">Weekend e vacanze</a></li>
           </ul>
         </div>
         <div class="pilastro">
           <img loading="lazy" src="https://www.associazione-aliante.it/wp-content/uploads/2018/11/sogno-home.jpg" width="309" height="104" alt="">
           <h2>Il sogno</h2>
           <p>La grande scommessa dell'associazione è il progetto “Insieme a noi per il dopo di noi”, per pianificare il futuro dei nostri ragazzi quando le famiglie non potranno più essere al loro fianco.</p>
-          <a class="leggi" href="https://www.associazione-aliante.it/insieme-a-noi-per-il-dopo-di-noi/">Scopri il progetto</a>
+          <a class="leggi" href="/insieme-a-noi-per-il-dopo-di-noi/">Scopri il progetto</a>
         </div>
       </div>
     </section>
@@ -430,8 +221,8 @@
         <div>
           <h2 id="sost-titolo">Ogni gita, ogni prova di teatro, ogni weekend parte da qui.</h2>
           <p class="lead">L'Aliante vive grazie a volontari, famiglie e sostenitori. Puoi aiutarci con il 5x1000, con un bonifico o con una donazione online.</p>
-          <a class="btn btn-rosso" href="https://www.associazione-aliante.it/sostienici-2/dona-ora/">Dona ora</a>
-          <p class="altri"><a href="https://www.associazione-aliante.it/sostienici-2/">Tutti i modi per sostenerci</a></p>
+          <a class="btn btn-rosso" href="/sostienici-2/dona-ora/">Dona ora</a>
+          <p class="altri"><a href="/sostienici-2/">Tutti i modi per sostenerci</a></p>
         </div>
         <div class="cinque">
           <h3>Il tuo 5x1000 all'Aliante</h3>
@@ -463,20 +254,22 @@
       <div class="piede">
         <div>
           <h2>Associazione di volontariato L'Aliante</h2>
-          <p>Sede legale: Casa della Solidarietà, Via del Fanciullo 6<br>40033 Casalecchio di Reno (BO)<br>CF 91188510373</p>
+          <p>Sede legale: Casa della Solidarietà, Via del Fanciullo 6<br>40033 Casalecchio di Reno (BO)<br>Sede operativa: Via Andreini 27/b, 40127 Bologna<br>CF 91188510373</p>
         </div>
         <div>
           <h2>Contatti</h2>
           <ul>
             <li><a href="mailto:ass.aliante@libero.it">ass.aliante@libero.it</a></li>
-            <li><a href="https://www.associazione-aliante.it/contatti/">Scrivici o vieni a trovarci</a></li>
+            <li><a href="tel:+393288785956">328 878 5956</a></li>
+            <li><a href="/contatti/">Tutti i contatti</a></li>
             <li><a class="fb" href="https://www.facebook.com/associazionealiante" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.3H8v3h2.6V21z"/></svg>Seguici su Facebook</a></li>
           </ul>
         </div>
         <div>
           <h2>Trasparenza</h2>
           <ul>
-            <li><a href="https://www.associazione-aliante.it/amministrazione-trasparente/">Amministrazione trasparente</a></li>
+            <li><a href="/amministrazione-trasparente/">Amministrazione trasparente</a></li>
+            <li><a href="https://www.associazione-aliante.it/wp-content/uploads/2025/01/ALIANTE-STATUTO-PDF-FIRMATO.pdf">Statuto (PDF)</a></li>
             <li><a href="https://www.iubenda.com/privacy-policy/98669370">Privacy policy</a></li>
           </ul>
         </div>
@@ -485,90 +278,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      // Menu mobile
-      var btn = document.querySelector('.menu-btn');
-      var nav = document.getElementById('menu');
-      btn.addEventListener('click', function () {
-        var aperto = nav.classList.toggle('aperto');
-        btn.setAttribute('aria-expanded', aperto);
-      });
-
-      // Sottomenu (click/tastiera, chiusura con Esc o click fuori)
-      var voci = document.querySelectorAll('.nav button.voce');
-      function chiudiTutti(tranne) {
-        voci.forEach(function (v) {
-          if (v === tranne) return;
-          v.setAttribute('aria-expanded', 'false');
-          document.getElementById(v.getAttribute('aria-controls')).hidden = true;
-        });
-      }
-      voci.forEach(function (v) {
-        v.addEventListener('click', function (e) {
-          e.stopPropagation();
-          var apri = v.getAttribute('aria-expanded') !== 'true';
-          chiudiTutti(v);
-          v.setAttribute('aria-expanded', apri);
-          document.getElementById(v.getAttribute('aria-controls')).hidden = !apri;
-        });
-      });
-      document.addEventListener('click', function (e) { if (!nav.contains(e.target)) chiudiTutti(); });
-      document.addEventListener('keydown', function (e) {
-        if (e.key !== 'Escape') return;
-        var aperta = document.querySelector('.nav button.voce[aria-expanded="true"]');
-        chiudiTutti();
-        if (aperta) aperta.focus();
-      });
-
-      // Carosello senza scorrimento automatico
-      var lista = document.getElementById('slides');
-      var slides = lista.children;
-      var titolo = document.getElementById('slide-titolo');
-      var conta = document.getElementById('slide-conta');
-      var corrente = 0;
-      function aggiorna(i) {
-        corrente = i;
-        titolo.textContent = slides[i].dataset.titolo;
-        titolo.href = slides[i].dataset.href;
-        conta.textContent = (i + 1) + ' di ' + slides.length;
-        for (var k = 0; k < slides.length; k++) {
-          slides[k].setAttribute('aria-hidden', k !== i);
-          slides[k].querySelector('a').tabIndex = k === i ? 0 : -1;
-        }
-      }
-      function vai(i) {
-        i = (i + slides.length) % slides.length;
-        lista.scrollTo({ left: lista.clientWidth * i, behavior: 'smooth' });
-        aggiorna(i);
-      }
-      document.getElementById('prec').addEventListener('click', function () { vai(corrente - 1); });
-      document.getElementById('succ').addEventListener('click', function () { vai(corrente + 1); });
-      var t;
-      lista.addEventListener('scroll', function () {
-        clearTimeout(t);
-        t = setTimeout(function () {
-          var i = Math.round(lista.scrollLeft / lista.clientWidth);
-          if (i !== corrente) aggiorna(i);
-        }, 80);
-      });
-      aggiorna(0);
-
-      // Copia codice fiscale / IBAN
-      document.querySelectorAll('.copia').forEach(function (b) {
-        b.addEventListener('click', function () {
-          var testo = document.getElementById(b.dataset.copia).textContent.replace(/\s/g, '');
-          var fatto = function () {
-            b.textContent = 'Copiato';
-            b.setAttribute('data-fatto', '');
-            setTimeout(function () { b.textContent = 'Copia'; b.removeAttribute('data-fatto'); }, 2000);
-          };
-          if (navigator.clipboard) navigator.clipboard.writeText(testo).then(fatto, function () {});
-        });
-      });
-
-      document.getElementById('anno').textContent = new Date().getFullYear();
-    })();
-  </script>
+  <script src="/assets/sito.js"></script>
 </body>
 </html>
