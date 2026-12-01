@@ -1,5 +1,7 @@
 # Sito dell'Associazione L'Aliante
 
+> **Tema WordPress**: la cartella [`tema-wordpress/`](tema-wordpress/) contiene il tema "L'Aliante", da installare sul sito WordPress attuale. Le istruzioni sono in [`tema-wordpress/INSTALLAZIONE.md`](tema-wordpress/INSTALLAZIONE.md). Il resto del repository è la versione statica dello stesso sito, senza WordPress.
+
 Nuova versione statica di [associazione-aliante.it](https://www.associazione-aliante.it/): HTML e CSS semplici, senza WordPress né librerie esterne.
 
 ## Struttura
