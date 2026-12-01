@@ -312,6 +312,12 @@ footer li { margin-bottom: .3rem; }
 .documenti li { display: flex; justify-content: space-between; gap: 1rem; padding: .8rem 0; margin: 0 !important; border-bottom: 1px solid var(--cielo); }
 .documenti a { font-weight: 700; }
 .documenti span { font-size: .9rem; color: var(--grigio); }
-h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+h1, h2, h3 { overflow-wrap: break-word; }
+@media (max-width: 40rem) { h1, h2, h3 { hyphens: auto; } }
 .prosa { overflow-wrap: break-word; }
 .prosa a { overflow-wrap: anywhere; }
+.notizia img { height: 6rem; }
+.scheda-art img, .scheda-art .segnaposto { height: 6rem; }
+@media (max-width: 30rem) { .scheda-art img, .scheda-art .segnaposto { height: 4.125rem; } }
+.colonne > *, .prosa { min-width: 0; }
+.prosa img, .prosa video, .prosa iframe, .prosa table, .prosa div { max-width: 100% !important; }
