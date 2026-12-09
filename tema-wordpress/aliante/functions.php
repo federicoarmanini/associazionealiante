@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ALIANTE_VERSIONE', '1.1.0' );
+define( 'ALIANTE_VERSIONE', '1.2.0' );
 
 /* -------------------------------------------------------------------------
  * Impostazioni del tema
@@ -156,6 +156,7 @@ function aliante_predefiniti() {
 		'paypal_id'        => 'B4BG6FTJV6H4G',
 		'quota'            => '25',
 		'email'            => 'ass.aliante@libero.it',
+		'email_modulo'     => '',
 		'pec'              => 'aliantebologna@pec.it',
 		'cellulare'        => '328 878 5956',
 		'telefono'         => '051 633 5079',
@@ -200,7 +201,7 @@ function aliante_tel( $numero ) {
 function aliante_customizer( $wpc ) {
 	$wpc->add_section( 'aliante_dati', array(
 		'title'       => __( "Dati dell'associazione", 'aliante' ),
-		'description' => __( 'Testi e recapiti usati in homepage, nel piè di pagina e negli shortcode [aliante_iban], [aliante_5x1000], [aliante_paypal] e [aliante_contatti].', 'aliante' ),
+		'description' => __( 'Testi e recapiti usati in homepage, nel piè di pagina e negli shortcode [aliante_iban], [aliante_5x1000], [aliante_paypal], [aliante_contatti] e [aliante_modulo].', 'aliante' ),
 		'priority'    => 30,
 	) );
 	$campi = array(
@@ -216,6 +217,7 @@ function aliante_customizer( $wpc ) {
 		'paypal_id'      => array( 'PayPal: codice del pulsante (hosted_button_id)', 'text' ),
 		'quota'          => array( 'Quota associativa annuale (euro)', 'text' ),
 		'email'          => array( 'Email', 'text' ),
+		'email_modulo'   => array( 'Modulo di contatto: email che riceve i messaggi (vuoto = la email qui sopra)', 'text' ),
 		'pec'            => array( 'PEC', 'text' ),
 		'cellulare'      => array( 'Cellulare', 'text' ),
 		'telefono'       => array( 'Telefono e fax', 'text' ),
@@ -286,6 +288,7 @@ require get_template_directory() . '/inc/menu.php';
  * Shortcode per le pagine Sostienici, Dona ora e Contatti
  * ---------------------------------------------------------------------- */
 require get_template_directory() . '/inc/shortcode.php';
+require get_template_directory() . '/inc/modulo.php';
 
 /* -------------------------------------------------------------------------
  * Elenchi di articoli: tutti in una pagina, divisi per anno

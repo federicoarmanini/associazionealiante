@@ -27,6 +27,7 @@ Gli screenshot sono presi da una copia di prova di WordPress con le pagine e gli
 - Supera il controllo automatico di accessibilità (axe, criteri WCAG 2.1 AA) su homepage, pagine, elenchi, ricerca e pagina 404.
 - Funziona con l'editor classico e con l'editor a blocchi: pulsanti, citazioni, tabelle, file e colonne hanno la grafica del sito, e l'editor mostra i colori del sito.
 - Se non c'è un plugin SEO, il tema aggiunge da solo descrizione e anteprima per i social. Se manca un'icona del sito, usa l'aliante come icona.
+- Nella pagina Contatti c'è un modulo di contatto. Manda un'email all'associazione e salva una copia di ogni messaggio in Bacheca. Ha un antispam senza captcha e chiede il consenso privacy.
 - Le pagine si stampano pulite, senza menu e con gli indirizzi dei link.
 - Recapiti, IBAN, codice fiscale e PayPal si modificano da **Aspetto → Personalizza → Dati dell'associazione**.
 

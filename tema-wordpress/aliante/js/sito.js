@@ -83,6 +83,11 @@
     });
   });
 
+  // Dopo l'invio del modulo, porta il focus sull'esito così viene letto subito.
+  var esito = document.querySelector('.modulo-esito');
+  // (dopo il caricamento: il salto a #modulo altrimenti toglie il focus).
+  if (esito) window.addEventListener('load', function () { setTimeout(function () { esito.focus(); }, 0); });
+
   var anno = document.getElementById('anno');
   if (anno) anno.textContent = new Date().getFullYear();
 })();

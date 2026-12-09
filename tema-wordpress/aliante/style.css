@@ -3,7 +3,7 @@ Theme Name: L'Aliante
 Theme URI: https://www.associazione-aliante.it/
 Author: Associazione L'Aliante
 Description: Tema dell'Associazione di volontariato L'Aliante di Bologna. Accessibile, leggero e senza dipendenze esterne: caratteri inclusi, nessuna libreria JavaScript. I recapiti si modificano da Aspetto > Personalizza > Dati dell'associazione.
-Version: 1.1.0
+Version: 1.2.0
 Requires at least: 4.9
 Requires PHP: 5.6
 License: GNU General Public License v2 or later
@@ -461,3 +461,35 @@ p.has-background, .wp-block-group.has-background { padding: 1.25rem 1.5rem; bord
   h1, h2, h3 { break-after: avoid; color: #000; }
   .colonne { display: block; }
 }
+
+/* -------------------------------------------------------------------------
+ * Modulo di contatto [aliante_modulo]
+ * ---------------------------------------------------------------------- */
+.modulo { margin-block: 2rem; }
+.prosa .modulo { margin-block: 2rem; }
+.modulo form { display: grid; gap: 0 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.modulo .largo { grid-column: 1 / -1; }
+.modulo .campo { display: flex; flex-direction: column; gap: .35rem; margin: 0 0 1rem; max-width: none; }
+.modulo label { font-weight: 700; }
+.modulo input[type="text"], .modulo input[type="email"], .modulo input[type="tel"], .modulo textarea {
+  font: inherit; color: var(--notte); background: var(--bianco); width: 100%;
+  padding: .7rem .9rem; border: 2px solid #8BA3B8; border-radius: var(--r-s);
+}
+.modulo textarea { resize: vertical; min-height: 9rem; }
+.modulo input:focus, .modulo textarea:focus { outline: 3px solid var(--sole); outline-offset: 1px; border-color: var(--notte); }
+.modulo [aria-invalid="true"] { border-color: var(--rosso); }
+.campo-err { color: var(--rosso-scuro); font-weight: 700; font-size: .95rem; }
+.modulo .scelta { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: .6rem; }
+.modulo .scelta label { flex: 1 1 0; font-weight: 400; }
+.modulo .scelta .campo-err { flex-basis: 100%; }
+.modulo input[type="checkbox"] { width: 1.35rem; height: 1.35rem; margin-top: .2rem; accent-color: var(--notte); flex-shrink: 0; }
+.modulo .btn { border: 0; }
+.modulo-esito { border-radius: var(--r-s); padding: 1rem 1.25rem; margin-bottom: 1.25rem; }
+.modulo-esito:focus { outline: 3px solid var(--sole); }
+.modulo-esito p, .modulo-esito ul { margin: 0; }
+.modulo-esito ul { margin-top: .5rem; padding-left: 1.2rem; }
+.modulo-esito.ok { background: var(--bianco); border-left: 4px solid #2E7D4F; }
+.modulo-esito.errore { background: var(--bianco); border-left: 4px solid var(--rosso); }
+.modulo-esito.errore a { color: var(--rosso-scuro); }
+.trappola { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.modulo, .modulo-esito, .modulo .campo { scroll-margin-top: 6rem; }

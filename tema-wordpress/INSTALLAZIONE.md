@@ -63,8 +63,19 @@ I testi usano degli shortcode che prendono i dati dal punto 3:
 | `[aliante_paypal]` | Il pulsante "Dona con PayPal". Per un altro pulsante: `[aliante_paypal codice="..."]` |
 | `[aliante_vantaggi]` | I riquadri su detrazione e deduzione fiscale |
 | `[aliante_contatti]` | Sedi, telefoni ed email |
+| `[aliante_modulo]` | Modulo di contatto (nella pagina Contatti compare da solo) |
 
 Si possono usare anche in qualunque altra pagina o articolo.
+
+## Modulo di contatto
+
+Nella pagina **Contatti** il modulo compare da solo, sotto i recapiti. Per metterlo in un'altra pagina, scrivi `[aliante_modulo]` nel testo.
+
+- **Dove arrivano i messaggi.** Arrivano all'email dell'associazione. Per usare un altro indirizzo, compila **Personalizza → Dati dell'associazione → Modulo di contatto**. Rispondendo all'email, rispondi direttamente a chi ha scritto.
+- **Copia di sicurezza.** Ogni messaggio viene salvato anche in Bacheca, nella voce **Messaggi**. La colonna "Avviso email" dice se l'email è partita. Se c'è scritto "Non partito", il messaggio è comunque lì.
+- **Fai una prova subito dopo l'attivazione.** Molti hosting spediscono male le email di WordPress, che finiscono nello spam o non partono. Se succede, installa il plugin gratuito **WP Mail SMTP** e collegalo alla casella dell'associazione (per Libero: server `smtp.libero.it`, porta 465, SSL).
+- **Antispam.** Non serve nessun captcha: il modulo scarta da solo i programmi automatici e accetta al massimo 5 messaggi all'ora dallo stesso indirizzo.
+- **Privacy.** Per inviare bisogna accettare la privacy policy. Nell'informativa di iubenda va aggiunto il trattamento "modulo di contatto" (nome, email, telefono). Cancella i messaggi vecchi da **Messaggi** quando non servono più.
 
 ## Come funziona il tema
 
