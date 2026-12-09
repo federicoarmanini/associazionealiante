@@ -1,0 +1,876 @@
+{
+ "version": "0.4",
+ "title": "Aliante – Chi siamo",
+ "type": "page",
+ "content": [
+  {
+   "id": "970dad1",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "12",
+     "row": "12",
+     "isLinked": true,
+     "unit": "px",
+     "size": 12
+    },
+    "flex_gap_tablet": {
+     "column": "10",
+     "row": "10",
+     "isLinked": true,
+     "unit": "px",
+     "size": 10
+    },
+    "flex_gap_mobile": {
+     "column": "8",
+     "row": "8",
+     "isLinked": true,
+     "unit": "px",
+     "size": 8
+    },
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "40",
+     "bottom": "56",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "51",
+     "right": "32",
+     "bottom": "45",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "38",
+     "right": "16",
+     "bottom": "34",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#DCEBF2",
+    "html_tag": "header"
+   },
+   "elements": [
+    {
+     "id": "9709cf3",
+     "elType": "widget",
+     "settings": {
+      "title": "Chi siamo",
+      "header_size": "h1",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=primary"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading"
+    },
+    {
+     "id": "970bbe2",
+     "elType": "widget",
+     "settings": {
+      "editor": "<p>Un'associazione libera, apartitica e senza scopo di lucro, fondata da genitori di giovani e adulti con disabilità.</p>",
+      "text_color": "#24486D",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 21,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 64,
+       "sizes": []
+      },
+      "_element_custom_width_tablet": {
+       "unit": "%",
+       "size": 85,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "text-editor"
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "971568d",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px",
+     "size": 32
+    },
+    "flex_gap_tablet": {
+     "column": "27",
+     "row": "27",
+     "isLinked": true,
+     "unit": "px",
+     "size": 27
+    },
+    "flex_gap_mobile": {
+     "column": "22",
+     "row": "22",
+     "isLinked": true,
+     "unit": "px",
+     "size": 22
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "45",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "34",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "html_tag": "section"
+   },
+   "elements": [
+    {
+     "id": "971379e",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_tablet": "column",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "48",
+       "row": "48",
+       "isLinked": true,
+       "unit": "px",
+       "size": 48
+      },
+      "flex_gap_tablet": {
+       "column": "40",
+       "row": "40",
+       "isLinked": true,
+       "unit": "px",
+       "size": 40
+      },
+      "flex_gap_mobile": {
+       "column": "32",
+       "row": "32",
+       "isLinked": true,
+       "unit": "px",
+       "size": 32
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_align_items": "flex-start",
+      "flex_justify_content": "space-between"
+     },
+     "elements": [
+      {
+       "id": "970f9c0",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 64,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "20",
+         "row": "20",
+         "isLinked": true,
+         "unit": "px",
+         "size": 20
+        },
+        "flex_gap_tablet": {
+         "column": "18",
+         "row": "18",
+         "isLinked": true,
+         "unit": "px",
+         "size": 18
+        },
+        "flex_gap_mobile": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px",
+         "size": 16
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "96db68b",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>L'Aliante è un'associazione libera, apartitica, priva di ogni finalità di lucro e aperta a tutti. È stata fondata da genitori di giovani e adulti con disabilità per migliorare l'autonomia delle persone con disabilità, promuovere la solidarietà e rispondere ai loro bisogni sociali.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "96dd57a",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Dal 2001 è iscritta ai registri del volontariato della Provincia di Bologna e dei Comuni del circondario. È ONLUS di diritto: le donazioni in suo favore godono dei benefici fiscali previsti dalla legge.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "96df469",
+         "elType": "widget",
+         "settings": {
+          "title": "La nostra missione",
+          "header_size": "h2",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "96e1358",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Fin dai primi anni l'Aliante si è data un obiettivo: migliorare la qualità di vita delle persone con disabilità, aiutarle a conquistare più autonomia e difendere il loro diritto alla relazione e a una pari dignità sociale.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "96e3247",
+         "elType": "widget",
+         "settings": {
+          "blockquote_content": "Creare le condizioni per la non discriminazione, le pari opportunità e la possibilità di vivere nella collettività in piena visibilità.",
+          "tweet_button": "",
+          "author_name": "",
+          "blockquote_skin": "border",
+          "alignment": "left",
+          "border_width": {
+           "unit": "px",
+           "size": 4,
+           "sizes": []
+          },
+          "border_gap": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "8",
+           "left": "0",
+           "isLinked": false
+          },
+          "__globals__": {
+           "content_text_color": "globals/colors?id=primary",
+           "content_typography_typography": "globals/typography?id=secondary",
+           "border_color": "globals/colors?id=accent"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "blockquote"
+        },
+        {
+         "id": "96e5136",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Per questo ci battiamo contro ogni forma di ghettizzazione ed esclusione.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "96e7025",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Ragazzi e volontari dell'Aliante insieme",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 380,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 340,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 220,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "96e8f14",
+         "elType": "widget",
+         "settings": {
+          "title": "Come lavoriamo",
+          "header_size": "h2",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "96eae03",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Con l'aiuto di operatori specializzati, l'Aliante promuove iniziative per i ragazzi con disabilità che puntano a una civiltà dell'inclusione: non deve essere solo la persona con disabilità a fare uno sforzo per partecipare alla vita sociale, anche la società deve essere pronta ad accogliere.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "96eccf2",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Le nostre attività sono in parte ludiche e in parte educative. Ludiche, perché il divertimento aiuta i ragazzi a partecipare attivamente. Educative, perché l'educazione deve continuare nel tempo per non perdere le capacità conquistate.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "96eebe1",
+         "elType": "widget",
+         "settings": {
+          "title": "Scopri le nostre attività",
+          "header_size": "p",
+          "link": {
+           "url": "/attivita/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "97118af",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 32,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "20",
+         "row": "20",
+         "isLinked": true,
+         "unit": "px",
+         "size": 20
+        },
+        "flex_gap_tablet": {
+         "column": "18",
+         "row": "18",
+         "isLinked": true,
+         "unit": "px",
+         "size": 18
+        },
+        "flex_gap_mobile": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px",
+         "size": 16
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "9700248",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "14",
+           "row": "14",
+           "isLinked": true,
+           "unit": "px",
+           "size": 14
+          },
+          "padding": {
+           "unit": "px",
+           "top": "32",
+           "right": "32",
+           "bottom": "32",
+           "left": "32",
+           "isLinked": true
+          },
+          "padding_tablet": {
+           "unit": "px",
+           "top": "28",
+           "right": "28",
+           "bottom": "28",
+           "left": "28",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "22",
+           "right": "22",
+           "bottom": "22",
+           "left": "22",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#EEF5F9",
+          "border_radius": {
+           "unit": "px",
+           "top": "18",
+           "right": "18",
+           "bottom": "18",
+           "left": "18",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "96f0ad0",
+           "elType": "widget",
+           "settings": {
+            "title": "Conosci meglio l'Aliante",
+            "header_size": "h3",
+            "__globals__": {
+             "title_color": "globals/colors?id=primary",
+             "typography_typography": "globals/typography?id=primary"
+            }
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "heading"
+          },
+          {
+           "id": "96fe359",
+           "elType": "widget",
+           "settings": {
+            "view": "traditional",
+            "icon_list": [
+             {
+              "text": "Il nome, la storia",
+              "_id": "96f29bf",
+              "selected_icon": {
+               "value": "fas fa-chevron-right",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": "/chi-siamo/il-nome-la-storia/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Il volontariato",
+              "_id": "96f48ae",
+              "selected_icon": {
+               "value": "fas fa-chevron-right",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": "/chi-siamo/il-volontariato/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Consulenza legale",
+              "_id": "96f679d",
+              "selected_icon": {
+               "value": "fas fa-chevron-right",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": "/chi-siamo/consulenza-legale/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Il progetto “Insieme a noi per il dopo di noi”",
+              "_id": "96f868c",
+              "selected_icon": {
+               "value": "fas fa-chevron-right",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": "/insieme-a-noi-per-il-dopo-di-noi/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Amministrazione trasparente",
+              "_id": "96fa57b",
+              "selected_icon": {
+               "value": "fas fa-chevron-right",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": "/amministrazione-trasparente/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Leggi lo Statuto (PDF)",
+              "_id": "96fc46a",
+              "selected_icon": {
+               "value": "fas fa-chevron-right",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": "https://www.associazione-aliante.it/wp-content/uploads/2025/01/ALIANTE-STATUTO-PDF-FIRMATO.pdf",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "space_between": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "icon_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "text_indent": {
+             "unit": "px",
+             "size": 8,
+             "sizes": []
+            },
+            "icon_typography_typography": "custom",
+            "icon_typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "icon_typography_line_height": {
+             "unit": "em",
+             "size": 1.4,
+             "sizes": []
+            },
+            "divider": "yes",
+            "divider_style": "solid",
+            "divider_color": "#DCEBF2",
+            "divider_weight": {
+             "unit": "px",
+             "size": 1,
+             "sizes": []
+            },
+            "__globals__": {
+             "icon_color": "globals/colors?id=secondary",
+             "text_color": "globals/colors?id=primary",
+             "text_color_hover": "globals/colors?id=secondary"
+            }
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "icon-list"
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "9707e04",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "14",
+           "row": "14",
+           "isLinked": true,
+           "unit": "px",
+           "size": 14
+          },
+          "padding": {
+           "unit": "px",
+           "top": "32",
+           "right": "32",
+           "bottom": "32",
+           "left": "32",
+           "isLinked": true
+          },
+          "padding_tablet": {
+           "unit": "px",
+           "top": "28",
+           "right": "28",
+           "bottom": "28",
+           "left": "28",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "22",
+           "right": "22",
+           "bottom": "22",
+           "left": "22",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#EEF5F9",
+          "border_radius": {
+           "unit": "px",
+           "top": "18",
+           "right": "18",
+           "bottom": "18",
+           "left": "18",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "9702137",
+           "elType": "widget",
+           "settings": {
+            "title": "Vuoi darci una mano?",
+            "header_size": "h3",
+            "__globals__": {
+             "title_color": "globals/colors?id=primary",
+             "typography_typography": "globals/typography?id=primary"
+            }
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "heading"
+          },
+          {
+           "id": "9704026",
+           "elType": "widget",
+           "settings": {
+            "editor": "<p>Puoi diventare volontario, associarti con 25 euro l'anno o sostenerci con una donazione.</p>",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "__globals__": {
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "text-editor"
+          },
+          {
+           "id": "9705f15",
+           "elType": "widget",
+           "settings": {
+            "text": "Sostienici",
+            "link": {
+             "url": "/sostienici-2/",
+             "is_external": "",
+             "nofollow": ""
+            },
+            "size": "md",
+            "button_text_color": "#FFFFFF",
+            "hover_color": "#FFFFFF",
+            "button_background_hover_color": "#8F2C22",
+            "__globals__": {
+             "typography": "globals/typography?id=accent",
+             "background_color": "globals/colors?id=secondary"
+            }
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "button"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes",
+  "template": "elementor_header_footer"
+ }
+}

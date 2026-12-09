@@ -1,0 +1,1944 @@
+{
+ "version": "0.4",
+ "title": "Aliante – Attività",
+ "type": "page",
+ "content": [
+  {
+   "id": "88d71cb",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "12",
+     "row": "12",
+     "isLinked": true,
+     "unit": "px",
+     "size": 12
+    },
+    "flex_gap_tablet": {
+     "column": "10",
+     "row": "10",
+     "isLinked": true,
+     "unit": "px",
+     "size": 10
+    },
+    "flex_gap_mobile": {
+     "column": "8",
+     "row": "8",
+     "isLinked": true,
+     "unit": "px",
+     "size": 8
+    },
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "40",
+     "bottom": "56",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "51",
+     "right": "32",
+     "bottom": "45",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "38",
+     "right": "16",
+     "bottom": "34",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#DCEBF2",
+    "html_tag": "header"
+   },
+   "elements": [
+    {
+     "id": "88d33ed",
+     "elType": "widget",
+     "settings": {
+      "title": "Le nostre attività",
+      "header_size": "h1",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=primary"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading"
+    },
+    {
+     "id": "88d52dc",
+     "elType": "widget",
+     "settings": {
+      "editor": "<p>I ragazzi dell'Aliante non vivono in un mondo a parte: vivono nella società e passano il tempo libero divertendosi come tutti i ragazzi.</p>",
+      "text_color": "#24486D",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 21,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 64,
+       "sizes": []
+      },
+      "_element_custom_width_tablet": {
+       "unit": "%",
+       "size": 85,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "text-editor"
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "88dce98",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px",
+     "size": 32
+    },
+    "flex_gap_tablet": {
+     "column": "27",
+     "row": "27",
+     "isLinked": true,
+     "unit": "px",
+     "size": 27
+    },
+    "flex_gap_mobile": {
+     "column": "22",
+     "row": "22",
+     "isLinked": true,
+     "unit": "px",
+     "size": 22
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "40",
+     "bottom": "72",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "45",
+     "right": "32",
+     "bottom": "58",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "34",
+     "right": "16",
+     "bottom": "43",
+     "left": "16",
+     "isLinked": false
+    },
+    "html_tag": "section"
+   },
+   "elements": [
+    {
+     "id": "88d90ba",
+     "elType": "widget",
+     "settings": {
+      "editor": "<p>L'obiettivo dell'Aliante è sempre stato favorire l'inclusione dei ragazzi con disabilità nella società. Le attività che organizziamo sono, da sempre, ludiche ed educative insieme.</p>",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 66,
+       "sizes": []
+      },
+      "_element_custom_width_tablet": {
+       "unit": "%",
+       "size": 90,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "__globals__": {
+       "text_color": "globals/colors?id=text",
+       "typography": "globals/typography?id=text"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "text-editor"
+    },
+    {
+     "id": "88dafa9",
+     "elType": "container",
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 3,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_gaps_mobile": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px",
+       "size": 16
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "8889c73",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px",
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_tablet": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "18",
+         "right": "18",
+         "bottom": "18",
+         "left": "18",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "2",
+         "right": "2",
+         "bottom": "2",
+         "left": "2",
+         "isLinked": true
+        },
+        "border_color": "#DCEBF2"
+       },
+       "elements": [
+        {
+         "id": "88820b7",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Foto: Giornate al Provvidone",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 170,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "8883fa6",
+         "elType": "widget",
+         "settings": {
+          "title": "Giornate al Provvidone",
+          "header_size": "h3",
+          "link": {
+           "url": "/attivita/giornate-al-provvidone/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "8885e95",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Il Provvidone è una casa colonica a Castel Maggiore gestita dal Dipartimento di Salute Mentale: un'oasi di pace dove i ragazzi fanno arte terapia, teatro e altre attività.</p>",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "8887d84",
+         "elType": "widget",
+         "settings": {
+          "title": "Scopri di più",
+          "header_size": "p",
+          "link": {
+           "url": "/attivita/giornate-al-provvidone/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "889371e",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px",
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_tablet": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "18",
+         "right": "18",
+         "bottom": "18",
+         "left": "18",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "2",
+         "right": "2",
+         "bottom": "2",
+         "left": "2",
+         "isLinked": true
+        },
+        "border_color": "#DCEBF2"
+       },
+       "elements": [
+        {
+         "id": "888bb62",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Foto: Weekend e vacanze",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 170,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "888da51",
+         "elType": "widget",
+         "settings": {
+          "title": "Weekend e vacanze",
+          "header_size": "h3",
+          "link": {
+           "url": "/attivita/weekend-e-vacanze/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "888f940",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Settimane di vacanza in località turistiche per sperimentare autonomia, relazioni, distacco dalla famiglia e la vita in ambienti nuovi.</p>",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "889182f",
+         "elType": "widget",
+         "settings": {
+          "title": "Scopri di più",
+          "header_size": "p",
+          "link": {
+           "url": "/attivita/weekend-e-vacanze/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "889d1c9",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px",
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_tablet": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "18",
+         "right": "18",
+         "bottom": "18",
+         "left": "18",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "2",
+         "right": "2",
+         "bottom": "2",
+         "left": "2",
+         "isLinked": true
+        },
+        "border_color": "#DCEBF2"
+       },
+       "elements": [
+        {
+         "id": "889560d",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Foto: Palestra alle scuole Salvemini",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 170,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "88974fc",
+         "elType": "widget",
+         "settings": {
+          "title": "Palestra alle scuole Salvemini",
+          "header_size": "h3",
+          "link": {
+           "url": "/attivita/palestra-alle-scuole-salvemini/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "88993eb",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Psicomotricità e arte terapia con Monica Zunelli, ogni venerdì.</p>",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "889b2da",
+         "elType": "widget",
+         "settings": {
+          "title": "Scopri di più",
+          "header_size": "p",
+          "link": {
+           "url": "/attivita/palestra-alle-scuole-salvemini/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "88a6c74",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px",
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_tablet": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "18",
+         "right": "18",
+         "bottom": "18",
+         "left": "18",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "2",
+         "right": "2",
+         "bottom": "2",
+         "left": "2",
+         "isLinked": true
+        },
+        "border_color": "#DCEBF2"
+       },
+       "elements": [
+        {
+         "id": "889f0b8",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Foto: Attività teatrale",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 170,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "88a0fa7",
+         "elType": "widget",
+         "settings": {
+          "title": "Attività teatrale",
+          "header_size": "h3",
+          "link": {
+           "url": "/attivita/attivita-teatrale/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "88a2e96",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Il laboratorio di teatro con Tita Ruggeri.</p>",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "88a4d85",
+         "elType": "widget",
+         "settings": {
+          "title": "Scopri di più",
+          "header_size": "p",
+          "link": {
+           "url": "/attivita/attivita-teatrale/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "88b071f",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px",
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_tablet": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "18",
+         "right": "18",
+         "bottom": "18",
+         "left": "18",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "2",
+         "right": "2",
+         "bottom": "2",
+         "left": "2",
+         "isLinked": true
+        },
+        "border_color": "#DCEBF2"
+       },
+       "elements": [
+        {
+         "id": "88a8b63",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Foto: Arte terapia in via Andreini",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 170,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "88aaa52",
+         "elType": "widget",
+         "settings": {
+          "title": "Arte terapia in via Andreini",
+          "header_size": "h3",
+          "link": {
+           "url": "/attivita/arte-terapia-nel-laboratorio-di-via-andreini/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "88ac941",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Il corso di acquerello nella nostra sede di via Andreini, concessa dal Comune di Bologna.</p>",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "88ae830",
+         "elType": "widget",
+         "settings": {
+          "title": "Scopri di più",
+          "header_size": "p",
+          "link": {
+           "url": "/attivita/arte-terapia-nel-laboratorio-di-via-andreini/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "88ba1ca",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px",
+         "size": 12
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_tablet": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "18",
+         "right": "18",
+         "bottom": "18",
+         "left": "18",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "2",
+         "right": "2",
+         "bottom": "2",
+         "left": "2",
+         "isLinked": true
+        },
+        "border_color": "#DCEBF2"
+       },
+       "elements": [
+        {
+         "id": "88b260e",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Foto: Uscite nel tempo libero",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 170,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "88b44fd",
+         "elType": "widget",
+         "settings": {
+          "title": "Uscite nel tempo libero",
+          "header_size": "h3",
+          "link": {
+           "url": "/attivita/attivita-ed-uscite-nel-tempo-libero/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "88b63ec",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Uscite e attività per vivere il tempo libero insieme, come tutti i ragazzi.</p>",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "88b82db",
+         "elType": "widget",
+         "settings": {
+          "title": "Scopri di più",
+          "header_size": "p",
+          "link": {
+           "url": "/attivita/attivita-ed-uscite-nel-tempo-libero/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "88e2b65",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "24",
+     "row": "24",
+     "isLinked": true,
+     "unit": "px",
+     "size": 24
+    },
+    "flex_gap_tablet": {
+     "column": "20",
+     "row": "20",
+     "isLinked": true,
+     "unit": "px",
+     "size": 20
+    },
+    "flex_gap_mobile": {
+     "column": "17",
+     "row": "17",
+     "isLinked": true,
+     "unit": "px",
+     "size": 17
+    },
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "40",
+     "bottom": "72",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "51",
+     "right": "32",
+     "bottom": "58",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "38",
+     "right": "16",
+     "bottom": "43",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#EEF5F9",
+    "html_tag": "section"
+   },
+   "elements": [
+    {
+     "id": "88ded87",
+     "elType": "widget",
+     "settings": {
+      "title": "Qualche momento insieme",
+      "header_size": "h2",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=primary"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading"
+    },
+    {
+     "id": "88e0c76",
+     "elType": "container",
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 3,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "12",
+       "row": "12",
+       "isLinked": true,
+       "unit": "px",
+       "size": 12
+      },
+      "grid_gaps_mobile": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px",
+       "size": 16
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "88bc0b9",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 1 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88bdfa8",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 2 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88bfe97",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 3 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88c1d86",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 4 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88c3c75",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 5 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88c5b64",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 6 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88c7a53",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 7 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88c9942",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 8 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88cb831",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 9 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88cd720",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 10 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88cf60f",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 11 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      },
+      {
+       "id": "88d14fe",
+       "elType": "widget",
+       "settings": {
+        "image_size": "large",
+        "_title": "Foto 12 delle attività",
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "object-fit": "cover",
+        "image_border_radius": {
+         "unit": "px",
+         "top": "10",
+         "right": "10",
+         "bottom": "10",
+         "left": "10",
+         "isLinked": true
+        },
+        "height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_tablet": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "height_mobile": {
+         "unit": "px",
+         "size": 130,
+         "sizes": []
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "image"
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes",
+  "template": "elementor_header_footer"
+ }
+}

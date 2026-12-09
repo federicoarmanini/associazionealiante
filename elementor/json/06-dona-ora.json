@@ -1,0 +1,921 @@
+{
+ "version": "0.4",
+ "title": "Aliante – Dona ora",
+ "type": "page",
+ "content": [
+  {
+   "id": "4ac2fa7",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "12",
+     "row": "12",
+     "isLinked": true,
+     "unit": "px",
+     "size": 12
+    },
+    "flex_gap_tablet": {
+     "column": "10",
+     "row": "10",
+     "isLinked": true,
+     "unit": "px",
+     "size": 10
+    },
+    "flex_gap_mobile": {
+     "column": "8",
+     "row": "8",
+     "isLinked": true,
+     "unit": "px",
+     "size": 8
+    },
+    "padding": {
+     "unit": "px",
+     "top": "64",
+     "right": "40",
+     "bottom": "56",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "51",
+     "right": "32",
+     "bottom": "45",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "38",
+     "right": "16",
+     "bottom": "34",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#DCEBF2",
+    "html_tag": "header"
+   },
+   "elements": [
+    {
+     "id": "4abd2da",
+     "elType": "widget",
+     "settings": {
+      "view": "inline",
+      "icon_list": [
+       {
+        "text": "Home",
+        "_id": "4ab94fc",
+        "selected_icon": {
+         "value": "",
+         "library": ""
+        },
+        "link": {
+         "url": "/",
+         "is_external": "",
+         "nofollow": ""
+        }
+       },
+       {
+        "text": "Sostienici",
+        "_id": "4abb3eb",
+        "selected_icon": {
+         "value": "",
+         "library": ""
+        },
+        "link": {
+         "url": "/sostienici-2/",
+         "is_external": "",
+         "nofollow": ""
+        }
+       }
+      ],
+      "space_between": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "icon_size": {
+       "unit": "px",
+       "size": 12,
+       "sizes": []
+      },
+      "text_indent": {
+       "unit": "px",
+       "size": 8,
+       "sizes": []
+      },
+      "icon_typography_typography": "custom",
+      "icon_typography_font_size": {
+       "unit": "px",
+       "size": 15,
+       "sizes": []
+      },
+      "icon_typography_line_height": {
+       "unit": "em",
+       "size": 1.4,
+       "sizes": []
+      },
+      "__globals__": {
+       "icon_color": "globals/colors?id=secondary",
+       "text_color": "globals/colors?id=primary",
+       "text_color_hover": "globals/colors?id=secondary"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "icon-list"
+    },
+    {
+     "id": "4abf1c9",
+     "elType": "widget",
+     "settings": {
+      "title": "Dona ora",
+      "header_size": "h1",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=primary"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading"
+    },
+    {
+     "id": "4ac10b8",
+     "elType": "widget",
+     "settings": {
+      "editor": "<p>Anche un piccolo contributo ci aiuta a finanziare le attività dei ragazzi.</p>",
+      "text_color": "#24486D",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 21,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 64,
+       "sizes": []
+      },
+      "_element_custom_width_tablet": {
+       "unit": "%",
+       "size": 85,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "text-editor"
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "4acab63",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px",
+     "size": 32
+    },
+    "flex_gap_tablet": {
+     "column": "27",
+     "row": "27",
+     "isLinked": true,
+     "unit": "px",
+     "size": 27
+    },
+    "flex_gap_mobile": {
+     "column": "22",
+     "row": "22",
+     "isLinked": true,
+     "unit": "px",
+     "size": 22
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "45",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "34",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "html_tag": "section"
+   },
+   "elements": [
+    {
+     "id": "4ac8c74",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_tablet": "column",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "48",
+       "row": "48",
+       "isLinked": true,
+       "unit": "px",
+       "size": 48
+      },
+      "flex_gap_tablet": {
+       "column": "40",
+       "row": "40",
+       "isLinked": true,
+       "unit": "px",
+       "size": 40
+      },
+      "flex_gap_mobile": {
+       "column": "32",
+       "row": "32",
+       "isLinked": true,
+       "unit": "px",
+       "size": 32
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_align_items": "flex-start",
+      "flex_justify_content": "space-between"
+     },
+     "elements": [
+      {
+       "id": "4ac4e96",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 64,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "20",
+         "row": "20",
+         "isLinked": true,
+         "unit": "px",
+         "size": 20
+        },
+        "flex_gap_tablet": {
+         "column": "18",
+         "row": "18",
+         "isLinked": true,
+         "unit": "px",
+         "size": 18
+        },
+        "flex_gap_mobile": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px",
+         "size": 16
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "4a9493f",
+         "elType": "widget",
+         "settings": {
+          "title": "Con PayPal",
+          "header_size": "h2",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "4a9682e",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Puoi donare in modo semplice e sicuro: clicca sul pulsante e segui le istruzioni di PayPal.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "4a9871d",
+         "elType": "widget",
+         "settings": {
+          "text": "Dona con PayPal",
+          "link": {
+           "url": "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=B4BG6FTJV6H4G",
+           "is_external": "on",
+           "nofollow": ""
+          },
+          "size": "md",
+          "button_text_color": "#FFFFFF",
+          "hover_color": "#FFFFFF",
+          "button_background_hover_color": "#8F2C22",
+          "__globals__": {
+           "typography": "globals/typography?id=accent",
+           "background_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "button"
+        },
+        {
+         "id": "4a9a60c",
+         "elType": "widget",
+         "settings": {
+          "title": "Con bonifico bancario",
+          "header_size": "h2",
+          "_margin": {
+           "unit": "px",
+           "top": "16",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "4aa9d84",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "14",
+           "row": "14",
+           "isLinked": true,
+           "unit": "px",
+           "size": 14
+          },
+          "padding": {
+           "unit": "px",
+           "top": "32",
+           "right": "32",
+           "bottom": "32",
+           "left": "32",
+           "isLinked": true
+          },
+          "padding_tablet": {
+           "unit": "px",
+           "top": "28",
+           "right": "28",
+           "bottom": "28",
+           "left": "28",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "22",
+           "right": "22",
+           "bottom": "22",
+           "left": "22",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#EEF5F9",
+          "border_radius": {
+           "unit": "px",
+           "top": "18",
+           "right": "18",
+           "bottom": "18",
+           "left": "18",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "4aa7e95",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "0",
+             "row": "0",
+             "isLinked": true,
+             "unit": "px",
+             "size": 0
+            },
+            "padding": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "border_border": "solid",
+            "border_width": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "1",
+             "left": "0",
+             "isLinked": false
+            },
+            "border_color": "#DCEBF2"
+           },
+           "elements": [
+            {
+             "id": "4aa02d9",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "4",
+               "row": "4",
+               "isLinked": true,
+               "unit": "px",
+               "size": 4
+              },
+              "padding": {
+               "unit": "px",
+               "top": "14",
+               "right": "0",
+               "bottom": "14",
+               "left": "0",
+               "isLinked": false
+              },
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": false
+              },
+              "border_color": "#DCEBF2"
+             },
+             "elements": [
+              {
+               "id": "4a9c4fb",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>IBAN Emil Banca</p>",
+                "text_color": "#4A5B6C",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 15,
+                 "sizes": []
+                },
+                "typography_font_size_tablet": {
+                 "unit": "px",
+                 "size": 15,
+                 "sizes": []
+                },
+                "typography_font_size_mobile": {
+                 "unit": "px",
+                 "size": 15,
+                 "sizes": []
+                }
+               },
+               "elements": [],
+               "isInner": false,
+               "widgetType": "text-editor"
+              },
+              {
+               "id": "4a9e3ea",
+               "elType": "widget",
+               "settings": {
+                "title": "IT76 X070 7202 4030 0000 0082 085",
+                "header_size": "p",
+                "__globals__": {
+                 "title_color": "globals/colors?id=primary",
+                 "typography_typography": "globals/typography?id=accent"
+                }
+               },
+               "elements": [],
+               "isInner": false,
+               "widgetType": "heading"
+              }
+             ],
+             "isInner": true
+            },
+            {
+             "id": "4aa5fa6",
+             "elType": "container",
+             "settings": {
+              "content_width": "full",
+              "flex_direction": "column",
+              "flex_gap": {
+               "column": "4",
+               "row": "4",
+               "isLinked": true,
+               "unit": "px",
+               "size": 4
+              },
+              "padding": {
+               "unit": "px",
+               "top": "14",
+               "right": "0",
+               "bottom": "14",
+               "left": "0",
+               "isLinked": false
+              },
+              "border_border": "solid",
+              "border_width": {
+               "unit": "px",
+               "top": "1",
+               "right": "0",
+               "bottom": "0",
+               "left": "0",
+               "isLinked": false
+              },
+              "border_color": "#DCEBF2"
+             },
+             "elements": [
+              {
+               "id": "4aa21c8",
+               "elType": "widget",
+               "settings": {
+                "editor": "<p>IBAN Banca Prossima</p>",
+                "text_color": "#4A5B6C",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                 "unit": "px",
+                 "size": 15,
+                 "sizes": []
+                },
+                "typography_font_size_tablet": {
+                 "unit": "px",
+                 "size": 15,
+                 "sizes": []
+                },
+                "typography_font_size_mobile": {
+                 "unit": "px",
+                 "size": 15,
+                 "sizes": []
+                }
+               },
+               "elements": [],
+               "isInner": false,
+               "widgetType": "text-editor"
+              },
+              {
+               "id": "4aa40b7",
+               "elType": "widget",
+               "settings": {
+                "title": "IT47 Q030 6909 6061 0000 0147 020",
+                "header_size": "p",
+                "__globals__": {
+                 "title_color": "globals/colors?id=primary",
+                 "typography_typography": "globals/typography?id=accent"
+                }
+               },
+               "elements": [],
+               "isInner": false,
+               "widgetType": "heading"
+              }
+             ],
+             "isInner": true
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "4aabc73",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Le donazioni con bonifico o assegno danno diritto alle agevolazioni fiscali previste per le organizzazioni di volontariato. <a href=\"/sostienici-2/\">Scopri quanto risparmi.</a></p>",
+          "text_color": "#4A5B6C",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "4ac6d85",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 32,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "20",
+         "row": "20",
+         "isLinked": true,
+         "unit": "px",
+         "size": 20
+        },
+        "flex_gap_tablet": {
+         "column": "18",
+         "row": "18",
+         "isLinked": true,
+         "unit": "px",
+         "size": 18
+        },
+        "flex_gap_mobile": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px",
+         "size": 16
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "4ab760d",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "14",
+           "row": "14",
+           "isLinked": true,
+           "unit": "px",
+           "size": 14
+          },
+          "padding": {
+           "unit": "px",
+           "top": "32",
+           "right": "32",
+           "bottom": "32",
+           "left": "32",
+           "isLinked": true
+          },
+          "padding_tablet": {
+           "unit": "px",
+           "top": "28",
+           "right": "28",
+           "bottom": "28",
+           "left": "28",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "22",
+           "right": "22",
+           "bottom": "22",
+           "left": "22",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#EEF5F9",
+          "border_radius": {
+           "unit": "px",
+           "top": "18",
+           "right": "18",
+           "bottom": "18",
+           "left": "18",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "4aadb62",
+           "elType": "widget",
+           "settings": {
+            "title": "Altri modi per aiutarci",
+            "header_size": "h3",
+            "__globals__": {
+             "title_color": "globals/colors?id=primary",
+             "typography_typography": "globals/typography?id=primary"
+            }
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "heading"
+          },
+          {
+           "id": "4ab571e",
+           "elType": "widget",
+           "settings": {
+            "view": "traditional",
+            "icon_list": [
+             {
+              "text": "Il 5x1000 all'Aliante",
+              "_id": "4aafa51",
+              "selected_icon": {
+               "value": "fas fa-chevron-right",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": "/sostienici-2/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Diventa socio con 25 euro l'anno",
+              "_id": "4ab1940",
+              "selected_icon": {
+               "value": "fas fa-chevron-right",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": "/sostienici-2/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             },
+             {
+              "text": "Diventa volontario",
+              "_id": "4ab382f",
+              "selected_icon": {
+               "value": "fas fa-chevron-right",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": "/chi-siamo/il-volontariato/",
+               "is_external": "",
+               "nofollow": ""
+              }
+             }
+            ],
+            "space_between": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "icon_size": {
+             "unit": "px",
+             "size": 12,
+             "sizes": []
+            },
+            "text_indent": {
+             "unit": "px",
+             "size": 8,
+             "sizes": []
+            },
+            "icon_typography_typography": "custom",
+            "icon_typography_font_size": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "icon_typography_line_height": {
+             "unit": "em",
+             "size": 1.4,
+             "sizes": []
+            },
+            "divider": "yes",
+            "divider_style": "solid",
+            "divider_color": "#DCEBF2",
+            "divider_weight": {
+             "unit": "px",
+             "size": 1,
+             "sizes": []
+            },
+            "__globals__": {
+             "icon_color": "globals/colors?id=secondary",
+             "text_color": "globals/colors?id=primary",
+             "text_color_hover": "globals/colors?id=secondary"
+            }
+           },
+           "elements": [],
+           "isInner": false,
+           "widgetType": "icon-list"
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes",
+  "template": "elementor_header_footer"
+ }
+}
