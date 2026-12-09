@@ -155,8 +155,8 @@ $pilastri = array(
 				<dl>
 					<div class="dato">
 						<dt><?php esc_html_e( 'Codice fiscale', 'aliante' ); ?></dt>
-						<dd class="cf" id="cf-home"><?php echo esc_html( aliante_opt( 'cf' ) ); ?></dd>
-						<button class="copia" type="button" data-copia="cf-home"><?php esc_html_e( 'Copia', 'aliante' ); ?></button>
+						<dd><span class="cf" id="cf-home"><?php echo esc_html( aliante_opt( 'cf' ) ); ?></span>
+						<button class="copia" type="button" data-copia="cf-home"><?php esc_html_e( 'Copia', 'aliante' ); ?></button></dd>
 					</div>
 					<?php
 					foreach ( array( 1, 2 ) as $i ) :
@@ -166,8 +166,8 @@ $pilastri = array(
 						?>
 					<div class="dato">
 						<dt><?php echo esc_html( 'IBAN ' . aliante_opt( 'iban' . $i . '_banca' ) ); ?></dt>
-						<dd id="iban-home-<?php echo intval( $i ); ?>"><?php echo esc_html( aliante_opt( 'iban' . $i ) ); ?></dd>
-						<button class="copia" type="button" data-copia="iban-home-<?php echo intval( $i ); ?>"><?php esc_html_e( 'Copia', 'aliante' ); ?></button>
+						<dd><span id="iban-home-<?php echo intval( $i ); ?>"><?php echo esc_html( aliante_opt( 'iban' . $i ) ); ?></span>
+						<button class="copia" type="button" data-copia="iban-home-<?php echo intval( $i ); ?>"><?php esc_html_e( 'Copia', 'aliante' ); ?></button></dd>
 					</div>
 					<?php endforeach; ?>
 				</dl>

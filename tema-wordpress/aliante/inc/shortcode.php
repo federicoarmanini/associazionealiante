@@ -17,13 +17,13 @@ function aliante_sc_5x1000() {
 	ob_start();
 	?>
 	<div class="cinque bordo">
-		<h3><?php esc_html_e( "Il tuo 5x1000 all'Aliante", 'aliante' ); ?></h3>
+		<h2 class="h3"><?php esc_html_e( "Il tuo 5x1000 all'Aliante", 'aliante' ); ?></h2>
 		<p><?php esc_html_e( 'Nella dichiarazione dei redditi firma nel riquadro del volontariato e scrivi il nostro codice fiscale. Non ti costa nulla.', 'aliante' ); ?></p>
 		<dl>
 			<div class="dato">
 				<dt><?php esc_html_e( 'Codice fiscale', 'aliante' ); ?></dt>
-				<dd class="cf" id="cf"><?php echo esc_html( aliante_opt( 'cf' ) ); ?></dd>
-				<button class="copia" type="button" data-copia="cf"><?php esc_html_e( 'Copia', 'aliante' ); ?></button>
+				<dd><span class="cf" id="cf"><?php echo esc_html( aliante_opt( 'cf' ) ); ?></span>
+				<button class="copia" type="button" data-copia="cf"><?php esc_html_e( 'Copia', 'aliante' ); ?></button></dd>
 			</div>
 		</dl>
 	</div>
@@ -44,8 +44,8 @@ function aliante_sc_iban() {
 		}
 		$id = 'iban' . $n . '-' . $i;
 		echo '<div class="dato"><dt>' . esc_html( sprintf( __( 'IBAN %s', 'aliante' ), aliante_opt( 'iban' . $i . '_banca' ) ) ) . '</dt>'
-			. '<dd id="' . esc_attr( $id ) . '">' . esc_html( $iban ) . '</dd>'
-			. '<button class="copia" type="button" data-copia="' . esc_attr( $id ) . '">' . esc_html__( 'Copia', 'aliante' ) . '</button></div>';
+			. '<dd><span id="' . esc_attr( $id ) . '">' . esc_html( $iban ) . '</span>'
+			. '<button class="copia" type="button" data-copia="' . esc_attr( $id ) . '">' . esc_html__( 'Copia', 'aliante' ) . '</button></dd></div>';
 	}
 	echo '</dl></div>';
 	return aliante_compatta( ob_get_clean() );

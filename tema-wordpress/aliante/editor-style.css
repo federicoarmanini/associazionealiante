@@ -1,0 +1,25 @@
+/* Stile dell'editor: chi scrive vede il testo come apparirà sul sito. */
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/atkinson-hyperlegible-400.woff2) format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/atkinson-hyperlegible-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible"; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/atkinson-hyperlegible-700.woff2) format("woff2"); }
+@font-face { font-family: "Corben"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/corben-400.woff2) format("woff2"); }
+@font-face { font-family: "Corben"; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/corben-700.woff2) format("woff2"); }
+:root { --notte: #16324F; --notte-2: #24486D; --cielo: #DCEBF2; --cielo-2: #EEF5F9; --rosso: #B23A2E; --rosso-scuro: #8F2C22; --sole: #F2B83B; --bianco: #FFFFFF; --grigio: #4A5B6C; --display: "Corben", Georgia, serif; --testo: "Atkinson Hyperlegible", system-ui, sans-serif; --r-s: 6px; --r-l: 18px; --gutter: 1.5rem; }
+body { font-family: var(--testo); font-size: 1.125rem; line-height: 1.65; color: var(--notte); background: #fff; }
+.wp-block { max-width: 736px; }
+.wp-block[data-align="wide"] { max-width: 1000px; }
+.wp-block[data-align="full"] { max-width: none; }
+h1, h2, h3, .editor-post-title__input, .wp-block-post-title { font-family: var(--display); font-weight: 700; line-height: 1.2; color: var(--notte); }
+h2 { font-size: 1.75rem; }
+h3 { font-size: 1.35rem; }
+h4 { font-family: var(--testo); font-size: 1.1rem; }
+a { color: var(--notte); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+blockquote, .wp-block-quote { margin: 1.5rem 0; padding: 1rem 1.25rem; background: var(--cielo-2); border-left: 4px solid var(--notte); }
+figcaption { font-size: .95rem; color: var(--grigio); }
+.wp-block-button__link { font: 700 1.05rem var(--testo); padding: .85rem 1.35rem; border-radius: 999px; background: var(--rosso); color: #fff; }
+.is-style-outline > .wp-block-button__link { background: transparent; border: 2px solid var(--notte); color: var(--notte); }
+.wp-block-pullquote { border-block: 3px solid var(--sole); }
+.wp-block-pullquote p { font-family: var(--display); font-size: 1.5rem; }
+.wp-block-separator { border: 0; border-top: 2px solid var(--cielo); }
+.wp-block-table td, .wp-block-table th { border: 1px solid var(--cielo); }
+.wp-block-file { padding: 1rem 1.25rem; background: var(--cielo-2); border-radius: var(--r-s); }

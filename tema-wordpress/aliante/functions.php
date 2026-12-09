@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ALIANTE_VERSIONE', '1.0.0' );
+define( 'ALIANTE_VERSIONE', '1.1.0' );
 
 /* -------------------------------------------------------------------------
  * Impostazioni del tema
@@ -27,6 +27,22 @@ function aliante_setup() {
 		'flex-width'  => true,
 	) );
 	add_theme_support( 'responsive-embeds' );
+
+	// Editor a blocchi: stessi colori, caratteri e larghezze del sito.
+	add_theme_support( 'wp-block-styles' );
+	add_theme_support( 'align-wide' );
+	add_theme_support( 'editor-styles' );
+	add_editor_style( 'editor-style.css' );
+	add_theme_support( 'disable-custom-colors' );
+	add_theme_support( 'editor-color-palette', array(
+		array( 'name' => __( 'Blu notte', 'aliante' ), 'slug' => 'notte', 'color' => '#16324F' ),
+		array( 'name' => __( 'Rosso', 'aliante' ), 'slug' => 'rosso', 'color' => '#B23A2E' ),
+		array( 'name' => __( 'Grigio', 'aliante' ), 'slug' => 'grigio', 'color' => '#4A5B6C' ),
+		array( 'name' => __( 'Cielo', 'aliante' ), 'slug' => 'cielo', 'color' => '#DCEBF2' ),
+		array( 'name' => __( 'Cielo chiaro', 'aliante' ), 'slug' => 'cielo-2', 'color' => '#EEF5F9' ),
+		array( 'name' => __( 'Sole', 'aliante' ), 'slug' => 'sole', 'color' => '#F2B83B' ),
+		array( 'name' => __( 'Bianco', 'aliante' ), 'slug' => 'bianco', 'color' => '#FFFFFF' ),
+	) );
 
 	// "main_nav" è lo stesso nome usato dal vecchio tema: il menu resta assegnato.
 	register_nav_menus( array(
@@ -60,6 +76,61 @@ function aliante_precarica_font() {
 	}
 }
 add_action( 'wp_head', 'aliante_precarica_font', 1 );
+
+/** Icona del sito di riserva, finché non se ne carica una da Personalizza > Identità del sito. */
+function aliante_favicon() {
+	if ( function_exists( 'has_site_icon' ) && has_site_icon() ) {
+		return;
+	}
+	echo '<link rel="icon" href="' . esc_url( get_template_directory_uri() . '/favicon.svg' ) . '" type="image/svg+xml">' . "\n";
+}
+add_action( 'wp_head', 'aliante_favicon', 3 );
+
+/**
+ * Descrizione e anteprima per i social, solo se non c'è un plugin SEO
+ * (Yoast, Rank Math, SEOPress, All in One SEO) che lo fa già.
+ */
+function aliante_meta_social() {
+	if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) || defined( 'SEOPRESS_VERSION' ) || defined( 'AIOSEO_VERSION' ) ) {
+		return;
+	}
+	if ( is_singular() && ! is_front_page() ) {
+		$titolo = aliante_titolo_pagina();
+		$testo  = aliante_estratto( null, 30 );
+		$url    = get_permalink();
+		$img    = has_post_thumbnail() ? get_the_post_thumbnail_url( null, 'large' ) : '';
+	} else {
+		$titolo = get_bloginfo( 'name' );
+		$testo  = aliante_opt( 'hero_testo' );
+		$url    = is_front_page() ? home_url( '/' ) : '';
+		$img    = '';
+	}
+	if ( ! $testo ) {
+		$testo = get_bloginfo( 'description' );
+	}
+	if ( ! $img ) {
+		$img = home_url( aliante_opt( 'banner_5x1000' ) );
+	}
+	$tag = array(
+		'description'    => $testo,
+		'og:type'        => is_singular( 'post' ) ? 'article' : 'website',
+		'og:site_name'   => get_bloginfo( 'name' ),
+		'og:locale'      => 'it_IT',
+		'og:title'       => $titolo,
+		'og:description' => $testo,
+		'og:url'         => $url,
+		'og:image'       => $img,
+		'twitter:card'   => 'summary_large_image',
+	);
+	foreach ( $tag as $nome => $valore ) {
+		if ( ! $valore ) {
+			continue;
+		}
+		$attr = ( 0 === strpos( $nome, 'og:' ) ) ? 'property' : 'name';
+		echo '<meta ' . $attr . '="' . esc_attr( $nome ) . '" content="' . esc_attr( $valore ) . '">' . "\n";
+	}
+}
+add_action( 'wp_head', 'aliante_meta_social', 4 );
 
 // Niente script delle emoji: il sito non ne ha bisogno.
 remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
@@ -241,9 +312,11 @@ function aliante_estratto( $post = null, $parole = 28 ) {
 		return '';
 	}
 	$testo = has_excerpt( $post ) ? $post->post_excerpt : strip_shortcodes( $post->post_content );
-	$testo = wp_strip_all_tags( $testo );
+	// Uno spazio dove finisce ogni elemento, così i blocchi non si incollano tra loro.
+	$testo = wp_strip_all_tags( str_replace( '</', ' </', $testo ) );
 	$testo = html_entity_decode( $testo, ENT_QUOTES, 'UTF-8' );
 	$testo = preg_replace( '/\s+/u', ' ', str_replace( "\xc2\xa0", ' ', $testo ) );
+	$testo = preg_replace( '/ ([,.;:!?)])/u', '$1', $testo );
 	return wp_trim_words( $testo, $parole, '…' );
 }
 
@@ -301,7 +374,8 @@ function aliante_riquadro_sostegno() {
 }
 
 /** Scheda di un articolo negli elenchi. */
-function aliante_scheda_articolo() {
+function aliante_scheda_articolo( $livello = 3 ) {
+	$h = 'h' . ( 2 === $livello ? 2 : 3 );
 	?>
 	<li class="scheda-art">
 		<?php
@@ -312,7 +386,7 @@ function aliante_scheda_articolo() {
 		}
 		?>
 		<div>
-			<h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3>
+			<<?php echo $h; ?>><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></<?php echo $h; ?>>
 			<p class="data"><time datetime="<?php echo esc_attr( get_the_date( 'Y-m-d' ) ); ?>"><?php echo esc_html( aliante_data_it() ); ?></time></p>
 			<p><?php echo esc_html( aliante_estratto( null, 30 ) ); ?></p>
 		</div>
