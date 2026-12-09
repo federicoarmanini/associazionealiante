@@ -25,7 +25,7 @@ if ( is_search() ) {
 				<?php
 				while ( have_posts() ) {
 					the_post();
-					aliante_scheda_articolo();
+					aliante_scheda_articolo( 2 );
 				}
 				?>
 			</ul>

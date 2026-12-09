@@ -74,6 +74,12 @@ Si possono usare anche in qualunque altra pagina o articolo.
 - **Eventi e News**: tutti gli articoli in una sola pagina, divisi per anno.
 - **Caratteri**: sono inclusi nel tema e non vengono scaricati da Google, così non serve il consenso ai cookie per i font.
 
+### Dopo l'aggiornamento di WordPress
+
+Con WordPress 5 o successivo gli articoli si scrivono con l'editor a blocchi. Il tema dà la grafica del sito a pulsanti, citazioni, tabelle, file da scaricare e colonne. Nell'editor i colori disponibili sono solo quelli del sito, così le pagine restano coerenti.
+
+Per l'icona che compare nella scheda del browser, carica il logo quadrato da **Aspetto → Personalizza → Identità del sito → Icona del sito**. Finché non lo fai, il tema usa l'aliante.
+
 ## Plugin
 
 - **Google Analytics by MonsterInsights**: si può disattivare. Usa Universal Analytics, che Google ha spento nel 2023. Il tema include già Google Tag Manager.
