@@ -1,0 +1,1824 @@
+{
+ "version": "0.4",
+ "title": "Aliante – Home",
+ "type": "page",
+ "content": [
+  {
+   "id": "36f6fbe",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "16",
+     "row": "16",
+     "isLinked": true,
+     "unit": "px",
+     "size": 16
+    },
+    "flex_gap_tablet": {
+     "column": "14",
+     "row": "14",
+     "isLinked": true,
+     "unit": "px",
+     "size": 14
+    },
+    "flex_gap_mobile": {
+     "column": "11",
+     "row": "11",
+     "isLinked": true,
+     "unit": "px",
+     "size": 11
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "40",
+     "bottom": "104",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "77",
+     "right": "32",
+     "bottom": "83",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "58",
+     "right": "16",
+     "bottom": "62",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#DCEBF2",
+    "html_tag": "section"
+   },
+   "elements": [
+    {
+     "id": "36ed513",
+     "elType": "widget",
+     "settings": {
+      "title": "Tempo libero, musica, movimento e teatro, insieme.",
+      "header_size": "h1",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 68,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 52,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 38,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.1,
+       "sizes": []
+      },
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 68,
+       "sizes": []
+      },
+      "_element_custom_width_tablet": {
+       "unit": "%",
+       "size": 85,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "__globals__": {
+       "title_color": "globals/colors?id=primary"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading"
+    },
+    {
+     "id": "36ef402",
+     "elType": "widget",
+     "settings": {
+      "editor": "<p>L'Aliante è un'associazione di volontariato nata da genitori di giovani con disabilità. Da Bologna lavoriamo per la loro autonomia e la loro dignità, ogni settimana.</p>",
+      "text_color": "#24486D",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 21,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 55,
+       "sizes": []
+      },
+      "_element_custom_width_tablet": {
+       "unit": "%",
+       "size": 75,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "text-editor"
+    },
+    {
+     "id": "36f50cf",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "flex_gap": {
+       "column": "12",
+       "row": "12",
+       "isLinked": true,
+       "unit": "px",
+       "size": 12
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_wrap": "wrap",
+      "margin": {
+       "unit": "px",
+       "top": "12",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "36f12f1",
+       "elType": "widget",
+       "settings": {
+        "text": "Fai una donazione",
+        "link": {
+         "url": "/sostienici-2/dona-ora/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "size": "md",
+        "button_text_color": "#FFFFFF",
+        "hover_color": "#FFFFFF",
+        "button_background_hover_color": "#8F2C22",
+        "__globals__": {
+         "typography": "globals/typography?id=accent",
+         "background_color": "globals/colors?id=secondary"
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "button"
+      },
+      {
+       "id": "36f31e0",
+       "elType": "widget",
+       "settings": {
+        "text": "Diventa volontario",
+        "link": {
+         "url": "/chi-siamo/il-volontariato/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "size": "md",
+        "background_color": "#00000000",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "2",
+         "right": "2",
+         "bottom": "2",
+         "left": "2",
+         "isLinked": true
+        },
+        "hover_color": "#FFFFFF",
+        "__globals__": {
+         "typography": "globals/typography?id=accent",
+         "button_text_color": "globals/colors?id=primary",
+         "border_color": "globals/colors?id=primary",
+         "button_background_hover_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "button"
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "36fad9c",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "0",
+     "row": "0",
+     "isLinked": true,
+     "unit": "px",
+     "size": 0
+    },
+    "flex_gap_tablet": {
+     "column": "0",
+     "row": "0",
+     "isLinked": true,
+     "unit": "px",
+     "size": 0
+    },
+    "flex_gap_mobile": {
+     "column": "0",
+     "row": "0",
+     "isLinked": true,
+     "unit": "px",
+     "size": 0
+    },
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "40",
+     "bottom": "32",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "32",
+     "right": "32",
+     "bottom": "26",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "24",
+     "right": "16",
+     "bottom": "19",
+     "left": "16",
+     "isLinked": false
+    },
+    "html_tag": "section"
+   },
+   "elements": [
+    {
+     "id": "36f8ead",
+     "elType": "widget",
+     "settings": {
+      "template_id": "",
+      "posts_per_page": 4,
+      "slides_to_show": "1",
+      "slides_to_show_tablet": "1",
+      "slides_to_show_mobile": "1",
+      "slides_to_scroll": "1",
+      "autoplay": "",
+      "infinite": "yes",
+      "speed": 500,
+      "arrows": "yes",
+      "pagination": "fraction",
+      "fraction_position": "outside",
+      "image_spacing_custom": {
+       "unit": "px",
+       "size": 0,
+       "sizes": []
+      },
+      "arrows_position": "inside",
+      "arrows_normal_background_background": "classic",
+      "arrows_normal_background_color": "#FFFFFF",
+      "arrows_size": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "post_query_post_type": "post",
+      "post_query_include": [
+       "terms"
+      ],
+      "post_query_include_term_ids": [
+       "14"
+      ],
+      "post_query_orderby": "post_date",
+      "post_query_order": "desc",
+      "post_query_ignore_sticky_posts": "yes",
+      "__globals__": {
+       "arrows_color": "globals/colors?id=primary"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "loop-carousel"
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "3704847",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "flex_gap_tablet": {
+     "column": "24",
+     "row": "24",
+     "isLinked": true,
+     "unit": "px",
+     "size": 24
+    },
+    "flex_gap_mobile": {
+     "column": "20",
+     "row": "20",
+     "isLinked": true,
+     "unit": "px",
+     "size": 20
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "40",
+     "bottom": "72",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "45",
+     "right": "32",
+     "bottom": "58",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "34",
+     "right": "16",
+     "bottom": "43",
+     "left": "16",
+     "isLinked": false
+    },
+    "html_tag": "section"
+   },
+   "elements": [
+    {
+     "id": "3700a69",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "12",
+       "row": "12",
+       "isLinked": true,
+       "unit": "px",
+       "size": 12
+      },
+      "flex_gap_tablet": {
+       "column": "12",
+       "row": "12",
+       "isLinked": true,
+       "unit": "px",
+       "size": 12
+      },
+      "flex_gap_mobile": {
+       "column": "4",
+       "row": "4",
+       "isLinked": true,
+       "unit": "px",
+       "size": 4
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "flex_justify_content": "space-between",
+      "flex_align_items_mobile": "flex-start"
+     },
+     "elements": [
+      {
+       "id": "36fcc8b",
+       "elType": "widget",
+       "settings": {
+        "title": "News dall'Aliante",
+        "header_size": "h2",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=primary"
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "heading"
+      },
+      {
+       "id": "36feb7a",
+       "elType": "widget",
+       "settings": {
+        "title": "Tutte le news",
+        "header_size": "p",
+        "link": {
+         "url": "/category/news/",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "__globals__": {
+         "title_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=accent",
+         "title_hover_color": "globals/colors?id=secondary"
+        }
+       },
+       "elements": [],
+       "isInner": false,
+       "widgetType": "heading"
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "3702958",
+     "elType": "widget",
+     "settings": {
+      "_skin": "classic",
+      "classic_columns": "2",
+      "classic_columns_tablet": "1",
+      "classic_columns_mobile": "1",
+      "classic_posts_per_page": 2,
+      "classic_thumbnail": "left",
+      "classic_thumbnail_size_size": "medium",
+      "classic_item_ratio": {
+       "unit": "px",
+       "size": 0.66,
+       "sizes": []
+      },
+      "classic_image_width": {
+       "unit": "%",
+       "size": 32,
+       "sizes": []
+      },
+      "classic_image_width_mobile": {
+       "unit": "%",
+       "size": 34,
+       "sizes": []
+      },
+      "classic_title_tag": "h3",
+      "classic_show_excerpt": "yes",
+      "classic_excerpt_length": 24,
+      "classic_meta_data": [],
+      "classic_show_read_more": "",
+      "classic_column_gap": {
+       "unit": "px",
+       "size": 40,
+       "sizes": []
+      },
+      "classic_row_gap": {
+       "unit": "px",
+       "size": 28,
+       "sizes": []
+      },
+      "classic_title_typography_typography": "custom",
+      "classic_title_typography_font_size": {
+       "unit": "px",
+       "size": 21,
+       "sizes": []
+      },
+      "classic_title_typography_font_size_mobile": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "classic_title_typography_text_decoration": "none",
+      "classic_title_spacing": {
+       "unit": "px",
+       "size": 8,
+       "sizes": []
+      },
+      "classic_excerpt_typography_typography": "custom",
+      "classic_excerpt_typography_font_size": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "classic_excerpt_color": "#4A5B6C",
+      "classic_img_border_radius": {
+       "unit": "px",
+       "top": "10",
+       "right": "10",
+       "bottom": "10",
+       "left": "10",
+       "isLinked": true
+      },
+      "posts_post_type": "post",
+      "posts_include": [
+       "terms"
+      ],
+      "posts_include_term_ids": [
+       "3"
+      ],
+      "posts_orderby": "post_date",
+      "posts_order": "desc",
+      "posts_ignore_sticky_posts": "yes",
+      "__globals__": {
+       "classic_title_color": "globals/colors?id=primary",
+       "classic_title_typography_typography": "globals/typography?id=primary"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "posts"
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "3730fc0",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px",
+     "size": 32
+    },
+    "flex_gap_tablet": {
+     "column": "27",
+     "row": "27",
+     "isLinked": true,
+     "unit": "px",
+     "size": 27
+    },
+    "flex_gap_mobile": {
+     "column": "22",
+     "row": "22",
+     "isLinked": true,
+     "unit": "px",
+     "size": 22
+    },
+    "padding": {
+     "unit": "px",
+     "top": "72",
+     "right": "40",
+     "bottom": "72",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "58",
+     "right": "32",
+     "bottom": "58",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "43",
+     "right": "16",
+     "bottom": "43",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#EEF5F9",
+    "html_tag": "section"
+   },
+   "elements": [
+    {
+     "id": "372f0d1",
+     "elType": "container",
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 3,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "40",
+       "row": "40",
+       "isLinked": true,
+       "unit": "px",
+       "size": 40
+      },
+      "grid_gaps_mobile": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px",
+       "size": 16
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "370e2f2",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "3706736",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Foto: Chi siamo",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 150,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 170,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "3708625",
+         "elType": "widget",
+         "settings": {
+          "title": "Chi siamo",
+          "header_size": "h2",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "370a514",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>L'Aliante è un'associazione libera, apartitica, senza scopo di lucro e aperta a tutti, fondata da genitori di giovani e adulti con disabilità.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "370c403",
+         "elType": "widget",
+         "settings": {
+          "title": "Leggi chi siamo",
+          "header_size": "p",
+          "link": {
+           "url": "/chi-siamo/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "3723737",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "371da6a",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Foto: Le attività",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 150,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 170,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "371f959",
+         "elType": "widget",
+         "settings": {
+          "title": "Le attività",
+          "header_size": "h2",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "3721848",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Il nostro obiettivo è favorire l'inclusione dei ragazzi con disabilità nella società. Ecco cosa facciamo insieme:</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "371bb7b",
+         "elType": "widget",
+         "settings": {
+          "view": "traditional",
+          "icon_list": [
+           {
+            "text": "Giornate al Provvidone",
+            "_id": "37101e1",
+            "selected_icon": {
+             "value": "fas fa-chevron-right",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": "/attivita/giornate-al-provvidone/",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "Uscite nel tempo libero",
+            "_id": "37120d0",
+            "selected_icon": {
+             "value": "fas fa-chevron-right",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": "/attivita/attivita-ed-uscite-nel-tempo-libero/",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "Palestra alle scuole Salvemini",
+            "_id": "3713fbf",
+            "selected_icon": {
+             "value": "fas fa-chevron-right",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": "/attivita/palestra-alle-scuole-salvemini/",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "Teatro",
+            "_id": "3715eae",
+            "selected_icon": {
+             "value": "fas fa-chevron-right",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": "/attivita/attivita-teatrale/",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "Arte terapia in via Andreini",
+            "_id": "3717d9d",
+            "selected_icon": {
+             "value": "fas fa-chevron-right",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": "/attivita/arte-terapia-nel-laboratorio-di-via-andreini/",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "Weekend e vacanze",
+            "_id": "3719c8c",
+            "selected_icon": {
+             "value": "fas fa-chevron-right",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": "/attivita/weekend-e-vacanze/",
+             "is_external": "",
+             "nofollow": ""
+            }
+           }
+          ],
+          "space_between": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "icon_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 8,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "icon_typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "divider": "yes",
+          "divider_style": "solid",
+          "divider_color": "#DCEBF2",
+          "divider_weight": {
+           "unit": "px",
+           "size": 1,
+           "sizes": []
+          },
+          "__globals__": {
+           "icon_color": "globals/colors?id=secondary",
+           "text_color": "globals/colors?id=primary",
+           "text_color_hover": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "icon-list"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "372d1e2",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "3725626",
+         "elType": "widget",
+         "settings": {
+          "image_size": "large",
+          "_title": "Foto: Il sogno",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
+          },
+          "object-fit": "cover",
+          "image_border_radius": {
+           "unit": "px",
+           "top": "12",
+           "right": "12",
+           "bottom": "12",
+           "left": "12",
+           "isLinked": true
+          },
+          "height": {
+           "unit": "px",
+           "size": 150,
+           "sizes": []
+          },
+          "height_tablet": {
+           "unit": "px",
+           "size": 170,
+           "sizes": []
+          },
+          "height_mobile": {
+           "unit": "px",
+           "size": 180,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "image"
+        },
+        {
+         "id": "3727515",
+         "elType": "widget",
+         "settings": {
+          "title": "Il sogno",
+          "header_size": "h2",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "3729404",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>La grande scommessa dell'associazione è il progetto “Insieme a noi per il dopo di noi”, per pianificare il futuro dei nostri ragazzi quando le famiglie non potranno più essere al loro fianco.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography": "globals/typography?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "372b2f3",
+         "elType": "widget",
+         "settings": {
+          "title": "Scopri il progetto",
+          "header_size": "p",
+          "link": {
+           "url": "/insieme-a-noi-per-il-dopo-di-noi/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "3757a6c",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px",
+     "size": 32
+    },
+    "flex_gap_tablet": {
+     "column": "27",
+     "row": "27",
+     "isLinked": true,
+     "unit": "px",
+     "size": 27
+    },
+    "flex_gap_mobile": {
+     "column": "22",
+     "row": "22",
+     "isLinked": true,
+     "unit": "px",
+     "size": 22
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "64",
+     "right": "32",
+     "bottom": "64",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "48",
+     "right": "16",
+     "bottom": "48",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "html_tag": "section",
+    "__globals__": {
+     "background_color": "globals/colors?id=primary"
+    }
+   },
+   "elements": [
+    {
+     "id": "3755b7d",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_tablet": "column",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "48",
+       "row": "48",
+       "isLinked": true,
+       "unit": "px",
+       "size": 48
+      },
+      "flex_gap_tablet": {
+       "column": "36",
+       "row": "36",
+       "isLinked": true,
+       "unit": "px",
+       "size": 36
+      },
+      "flex_gap_mobile": {
+       "column": "28",
+       "row": "28",
+       "isLinked": true,
+       "unit": "px",
+       "size": 28
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "flex_justify_content": "space-between"
+     },
+     "elements": [
+      {
+       "id": "373aa6b",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 48,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "18",
+         "row": "18",
+         "isLinked": true,
+         "unit": "px",
+         "size": 18
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "3732eaf",
+         "elType": "widget",
+         "settings": {
+          "title": "Ogni gita, ogni prova di teatro, ogni weekend parte da qui.",
+          "header_size": "h2",
+          "title_color": "#FFFFFF",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "3734d9e",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>L'Aliante vive grazie a volontari, famiglie e sostenitori. Puoi aiutarci con il 5x1000, con un bonifico o con una donazione online.</p>",
+          "text_color": "#DCEBF2",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "3736c8d",
+         "elType": "widget",
+         "settings": {
+          "text": "Dona ora",
+          "link": {
+           "url": "/sostienici-2/dona-ora/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "size": "md",
+          "button_text_color": "#FFFFFF",
+          "hover_color": "#FFFFFF",
+          "button_background_hover_color": "#8F2C22",
+          "__globals__": {
+           "typography": "globals/typography?id=accent",
+           "background_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "button"
+        },
+        {
+         "id": "3738b7c",
+         "elType": "widget",
+         "settings": {
+          "title": "Tutti i modi per sostenerci",
+          "header_size": "p",
+          "title_color": "#FFFFFF",
+          "link": {
+           "url": "/sostienici-2/",
+           "is_external": "",
+           "nofollow": ""
+          },
+          "__globals__": {
+           "typography_typography": "globals/typography?id=accent",
+           "title_hover_color": "globals/colors?id=accent"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "3753c8e",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 46,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "10",
+         "row": "10",
+         "isLinked": true,
+         "unit": "px",
+         "size": 10
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_tablet": {
+         "unit": "px",
+         "top": "28",
+         "right": "28",
+         "bottom": "28",
+         "left": "28",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_radius": {
+         "unit": "px",
+         "top": "18",
+         "right": "18",
+         "bottom": "18",
+         "left": "18",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "373c95a",
+         "elType": "widget",
+         "settings": {
+          "title": "Il tuo 5x1000 all'Aliante",
+          "header_size": "h3",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "373e849",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Nella dichiarazione dei redditi firma nel riquadro del volontariato e scrivi il nostro codice fiscale.</p>",
+          "text_color": "#4A5B6C",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        },
+        {
+         "id": "3751d9f",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "0",
+           "row": "0",
+           "isLinked": true,
+           "unit": "px",
+           "size": 0
+          },
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "1",
+           "left": "0",
+           "isLinked": false
+          },
+          "border_color": "#DCEBF2"
+         },
+         "elements": [
+          {
+           "id": "3744516",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "4",
+             "row": "4",
+             "isLinked": true,
+             "unit": "px",
+             "size": 4
+            },
+            "padding": {
+             "unit": "px",
+             "top": "14",
+             "right": "0",
+             "bottom": "14",
+             "left": "0",
+             "isLinked": false
+            },
+            "border_border": "solid",
+            "border_width": {
+             "unit": "px",
+             "top": "1",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
+            },
+            "border_color": "#DCEBF2"
+           },
+           "elements": [
+            {
+             "id": "3740738",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>Codice fiscale</p>",
+              "text_color": "#4A5B6C",
+              "typography_typography": "custom",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "isInner": false,
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "3742627",
+             "elType": "widget",
+             "settings": {
+              "title": "91188510373",
+              "header_size": "p",
+              "typography_typography": "custom",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 26,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 24,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 22,
+               "sizes": []
+              },
+              "typography_line_height": {
+               "unit": "em",
+               "size": 1.1,
+               "sizes": []
+              },
+              "__globals__": {
+               "title_color": "globals/colors?id=secondary"
+              }
+             },
+             "elements": [],
+             "isInner": false,
+             "widgetType": "heading"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "374a1e3",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "4",
+             "row": "4",
+             "isLinked": true,
+             "unit": "px",
+             "size": 4
+            },
+            "padding": {
+             "unit": "px",
+             "top": "14",
+             "right": "0",
+             "bottom": "14",
+             "left": "0",
+             "isLinked": false
+            },
+            "border_border": "solid",
+            "border_width": {
+             "unit": "px",
+             "top": "1",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
+            },
+            "border_color": "#DCEBF2"
+           },
+           "elements": [
+            {
+             "id": "3746405",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>IBAN Emil Banca</p>",
+              "text_color": "#4A5B6C",
+              "typography_typography": "custom",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "isInner": false,
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "37482f4",
+             "elType": "widget",
+             "settings": {
+              "title": "IT76 X070 7202 4030 0000 0082 085",
+              "header_size": "p",
+              "__globals__": {
+               "title_color": "globals/colors?id=primary",
+               "typography_typography": "globals/typography?id=accent"
+              }
+             },
+             "elements": [],
+             "isInner": false,
+             "widgetType": "heading"
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "374feb0",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+             "column": "4",
+             "row": "4",
+             "isLinked": true,
+             "unit": "px",
+             "size": 4
+            },
+            "padding": {
+             "unit": "px",
+             "top": "14",
+             "right": "0",
+             "bottom": "14",
+             "left": "0",
+             "isLinked": false
+            },
+            "border_border": "solid",
+            "border_width": {
+             "unit": "px",
+             "top": "1",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": false
+            },
+            "border_color": "#DCEBF2"
+           },
+           "elements": [
+            {
+             "id": "374c0d2",
+             "elType": "widget",
+             "settings": {
+              "editor": "<p>IBAN Banca Prossima</p>",
+              "text_color": "#4A5B6C",
+              "typography_typography": "custom",
+              "typography_font_size": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_size_tablet": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              },
+              "typography_font_size_mobile": {
+               "unit": "px",
+               "size": 15,
+               "sizes": []
+              }
+             },
+             "elements": [],
+             "isInner": false,
+             "widgetType": "text-editor"
+            },
+            {
+             "id": "374dfc1",
+             "elType": "widget",
+             "settings": {
+              "title": "IT47 Q030 6909 6061 0000 0147 020",
+              "header_size": "p",
+              "__globals__": {
+               "title_color": "globals/colors?id=primary",
+               "typography_typography": "globals/typography?id=accent"
+              }
+             },
+             "elements": [],
+             "isInner": false,
+             "widgetType": "heading"
+            }
+           ],
+           "isInner": true
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes",
+  "template": "elementor_header_footer"
+ }
+}

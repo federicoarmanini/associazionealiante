@@ -1,0 +1,565 @@
+{
+ "version": "0.4",
+ "title": "Aliante – Piè di pagina",
+ "type": "footer",
+ "content": [
+  {
+   "id": "9d114eb",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1232,
+     "sizes": []
+    },
+    "flex_gap": {
+     "column": "20",
+     "row": "20",
+     "isLinked": true,
+     "unit": "px",
+     "size": 20
+    },
+    "flex_gap_tablet": {
+     "column": "17",
+     "row": "17",
+     "isLinked": true,
+     "unit": "px",
+     "size": 17
+    },
+    "flex_gap_mobile": {
+     "column": "14",
+     "row": "14",
+     "isLinked": true,
+     "unit": "px",
+     "size": 14
+    },
+    "padding": {
+     "unit": "px",
+     "top": "48",
+     "right": "40",
+     "bottom": "32",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "38",
+     "right": "32",
+     "bottom": "26",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "29",
+     "right": "16",
+     "bottom": "19",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#DCEBF2",
+    "html_tag": "footer"
+   },
+   "elements": [
+    {
+     "id": "9d0d70d",
+     "elType": "container",
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "custom",
+       "size": "2fr 1fr 1fr",
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "custom",
+       "size": "1fr 1fr",
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "32",
+       "row": "32",
+       "isLinked": true,
+       "unit": "px",
+       "size": 32
+      },
+      "grid_gaps_mobile": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px",
+       "size": 16
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "9cf25fb",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "10",
+         "row": "10",
+         "isLinked": true,
+         "unit": "px",
+         "size": 10
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "grid_column_tablet": "span 2"
+       },
+       "elements": [
+        {
+         "id": "9cee81d",
+         "elType": "widget",
+         "settings": {
+          "title": "Associazione di volontariato L'Aliante",
+          "header_size": "h3",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.1,
+           "sizes": []
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "9cf070c",
+         "elType": "widget",
+         "settings": {
+          "editor": "<p>Sede legale: Casa della Solidarietà, Via del Fanciullo 6<br>40033 Casalecchio di Reno (BO)<br>Sede operativa: Via Andreini 27/b, 40127 Bologna<br>CF 91188510373</p>",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "__globals__": {
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "text-editor"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "9cffe84",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "10",
+         "row": "10",
+         "isLinked": true,
+         "unit": "px",
+         "size": 10
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "9cf44ea",
+         "elType": "widget",
+         "settings": {
+          "title": "Contatti",
+          "header_size": "h3",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.1,
+           "sizes": []
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "9cfdf95",
+         "elType": "widget",
+         "settings": {
+          "view": "traditional",
+          "icon_list": [
+           {
+            "text": "ass.aliante@libero.it",
+            "_id": "9cf63d9",
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "link": {
+             "url": "mailto:ass.aliante@libero.it",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "328 878 5956",
+            "_id": "9cf82c8",
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "link": {
+             "url": "tel:+393288785956",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "Tutti i contatti",
+            "_id": "9cfa1b7",
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "link": {
+             "url": "/contatti/",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "Seguici su Facebook",
+            "_id": "9cfc0a6",
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "link": {
+             "url": "https://www.facebook.com/associazionealiante",
+             "is_external": "on",
+             "nofollow": ""
+            }
+           }
+          ],
+          "space_between": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "icon_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 8,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "icon_typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "__globals__": {
+           "icon_color": "globals/colors?id=secondary",
+           "text_color": "globals/colors?id=primary",
+           "text_color_hover": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "icon-list"
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "9d0b81e",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "10",
+         "row": "10",
+         "isLinked": true,
+         "unit": "px",
+         "size": 10
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "9d01d73",
+         "elType": "widget",
+         "settings": {
+          "title": "Trasparenza",
+          "header_size": "h3",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.1,
+           "sizes": []
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "heading"
+        },
+        {
+         "id": "9d0992f",
+         "elType": "widget",
+         "settings": {
+          "view": "traditional",
+          "icon_list": [
+           {
+            "text": "Amministrazione trasparente",
+            "_id": "9d03c62",
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "link": {
+             "url": "/amministrazione-trasparente/",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "Statuto (PDF)",
+            "_id": "9d05b51",
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "link": {
+             "url": "https://www.associazione-aliante.it/wp-content/uploads/2025/01/ALIANTE-STATUTO-PDF-FIRMATO.pdf",
+             "is_external": "",
+             "nofollow": ""
+            }
+           },
+           {
+            "text": "Privacy policy",
+            "_id": "9d07a40",
+            "selected_icon": {
+             "value": "",
+             "library": ""
+            },
+            "link": {
+             "url": "https://www.iubenda.com/privacy-policy/98669370",
+             "is_external": "on",
+             "nofollow": ""
+            }
+           }
+          ],
+          "space_between": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "icon_size": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 8,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "icon_typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "__globals__": {
+           "icon_color": "globals/colors?id=secondary",
+           "text_color": "globals/colors?id=primary",
+           "text_color_hover": "globals/colors?id=secondary"
+          }
+         },
+         "elements": [],
+         "isInner": false,
+         "widgetType": "icon-list"
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "9d0f5fc",
+     "elType": "widget",
+     "settings": {
+      "style": "solid",
+      "weight": {
+       "unit": "px",
+       "size": 1,
+       "sizes": []
+      },
+      "color": "#DCEBF2",
+      "gap": {
+       "unit": "px",
+       "size": 8,
+       "sizes": []
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "divider"
+    },
+    {
+     "id": "9cec92e",
+     "elType": "widget",
+     "settings": {
+      "title": "",
+      "header_size": "p",
+      "title_color": "#4A5B6C",
+      "__dynamic__": {
+       "title": "[elementor-tag id=\"9ceaa3f\" name=\"current-date-time\" settings=\"%7B%22date_format%22%3A%22custom%22%2C%22time_format%22%3A%22default%22%2C%22custom_format%22%3A%22Y%22%2C%22before%22%3A%22%5Cu00a9%20%22%2C%22after%22%3A%22%20Associazione%20di%20volontariato%20L%27Aliante%22%7D\"]"
+      },
+      "__globals__": {
+       "typography_typography": "globals/typography?id=text"
+      }
+     },
+     "elements": [],
+     "isInner": false,
+     "widgetType": "heading"
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {}
+}

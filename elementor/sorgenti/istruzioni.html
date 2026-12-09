@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Istruzioni Elementor – Associazione L'Aliante</title>
+<style>
+@font-face{font-family:Corben;font-weight:700;src:url(../../tema-wordpress/aliante/fonts/corben-700.woff2) format("woff2")}
+@font-face{font-family:Corben;font-weight:400;src:url(../../tema-wordpress/aliante/fonts/corben-400.woff2) format("woff2")}
+@font-face{font-family:Atkinson;font-weight:400;src:url(../../tema-wordpress/aliante/fonts/atkinson-hyperlegible-400.woff2) format("woff2")}
+@font-face{font-family:Atkinson;font-weight:700;src:url(../../tema-wordpress/aliante/fonts/atkinson-hyperlegible-700.woff2) format("woff2")}
+@page{size:A4;margin:18mm 16mm 18mm 16mm}
+:root{--notte:#16324F;--rosso:#B23A2E;--cielo:#DCEBF2;--cielo2:#EEF5F9;--grigio:#4A5B6C;--giallo:#F2B83B}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Atkinson,sans-serif;font-size:10.5pt;line-height:1.5;color:var(--notte);margin:0;background:#fff}
+h1,h2,h3{font-family:Corben,serif;font-weight:700;line-height:1.15;margin:0}
+h1{font-size:30pt;margin-bottom:8pt}
+h2{font-size:17pt;margin:0 0 8pt;padding-top:4pt;break-after:avoid}
+h3{font-size:12pt;margin:14pt 0 5pt;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--notte)}
+code,.k{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:var(--cielo2);padding:1px 4px;border-radius:3px}
+.sezione{break-before:page}
+.copertina{height:255mm;display:flex;flex-direction:column;justify-content:space-between;background:var(--cielo);margin:-18mm -16mm 0;padding:28mm 20mm 20mm}
+.copertina .sopra{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:10pt;color:var(--rosso)}
+.copertina h1{font-size:38pt;margin:10pt 0 14pt}
+.copertina p{font-size:13pt;max-width:140mm}
+.copertina .anteprime{display:flex;gap:10mm;align-items:flex-start}
+.copertina img{border-radius:6px;box-shadow:0 2px 10px rgba(22,50,79,.18);display:block}
+.piccolo{font-size:9pt;color:var(--grigio)}
+table{width:100%;border-collapse:collapse;margin:4pt 0 10pt;font-size:9.5pt;break-inside:auto}
+tr{break-inside:avoid}
+th{text-align:left;background:var(--notte);color:#fff;font-weight:700;padding:5pt 6pt}
+td{padding:5pt 6pt;border-bottom:1px solid #c9d8e3;vertical-align:top}
+tr:nth-child(even) td{background:#f6fafc}
+.camp{display:inline-block;width:12pt;height:12pt;border-radius:3px;vertical-align:-2pt;margin-right:5pt;border:1px solid rgba(0,0,0,.15)}
+ol,ul{margin:0 0 8pt;padding-left:16pt}
+li{margin-bottom:3pt}
+.box{background:var(--cielo2);border-left:4pt solid var(--notte);padding:7pt 10pt;margin:6pt 0 10pt;break-inside:avoid}
+.box.att{border-color:var(--rosso)}
+.box.ok{border-color:#2E7D4F}
+.box strong:first-child{display:block;margin-bottom:2pt}
+.percorso{font-weight:700}
+.indice{columns:2;column-gap:12mm;padding-left:14pt}
+.check li{list-style:none;margin-left:-14pt}
+.check li::before{content:"☐  ";font-size:11pt}
+</style>
+</head>
+<body>
+
+<section class="copertina">
+  <div>
+    <div class="sopra">Associazione di volontariato L'Aliante · associazione-aliante.it</div>
+    <h1>Il sito con Elementor: istruzioni di montaggio</h1>
+    <p>Come impostare colori, caratteri e pulsanti, importare i 12 modelli JSON e collegare pagine, menu, blog e modulo contatti, in modo che tutto il sito dipenda da un unico punto: le <strong>Impostazioni sito</strong> di Elementor.</p>
+  </div>
+  <div class="anteprime">
+    <img src="anteprime/pdf_desktop.jpg" width="430" alt="Home page su computer">
+    <img src="anteprime/pdf_mobile.jpg" width="120" alt="Home page su telefono">
+    <img src="anteprime/pdf_mobile_blog.jpg" width="120" alt="Pagina blog su telefono">
+  </div>
+  <p class="piccolo">Versione 1.0 · dicembre 2026 · Elementor 4.4 + Pro Elements · tema Hello Elementor</p>
+</section>
+
+<section class="sezione">
+<h2>Indice</h2>
+<ol class="indice">
+  <li>Cosa c'è nel pacchetto</li>
+  <li>Prima di iniziare</li>
+  <li>Impostazioni sito: colori</li>
+  <li>Impostazioni sito: caratteri e testi</li>
+  <li>Impostazioni sito: pulsanti, moduli, layout</li>
+  <li>Importare i modelli</li>
+  <li>Le pagine</li>
+  <li>Theme Builder: intestazione, piè di pagina, articoli, archivi</li>
+  <li>Home: il carosello degli eventi</li>
+  <li>Menu</li>
+  <li>Blog e categorie</li>
+  <li>Le foto: sostituire i segnaposto</li>
+  <li>Modulo contatti</li>
+  <li>Controlli finali</li>
+  <li>Note e limiti</li>
+</ol>
+
+<h2 style="margin-top:14pt">1. Cosa c'è nel pacchetto</h2>
+<p>Nella cartella <code>elementor/json/</code> ci sono 12 file. Ogni file è un modello di Elementor costruito solo con contenitori e widget di Elementor e Pro Elements: niente HTML, niente codice incollato. Tutti i testi, colori e caratteri usano gli stili globali del sito, quindi se cambi un colore o un carattere nelle Impostazioni sito, cambia in tutte le pagine.</p>
+<table>
+<tr><th style="width:30%">File</th><th style="width:22%">Tipo</th><th>A cosa serve</th></tr>
+<tr><td><code>01-home.json</code></td><td>Pagina</td><td>Home: apertura, carosello eventi, ultime news, tre riquadri (Chi siamo, Attività, Il sogno), sezione Sostienici con 5×1000 e IBAN</td></tr>
+<tr><td><code>02-chi-siamo.json</code></td><td>Pagina</td><td>Storia, valori, citazione, statuto e trasparenza</td></tr>
+<tr><td><code>03-attivita.json</code></td><td>Pagina</td><td>Sei attività in schede e una galleria di 12 foto</td></tr>
+<tr><td><code>04-contatti.json</code></td><td>Pagina</td><td>Quattro riquadri (sedi, telefono, email, social) e modulo contatti</td></tr>
+<tr><td><code>05-sostienici.json</code></td><td>Pagina</td><td>Modi per sostenere l'associazione, con i pulsanti PayPal</td></tr>
+<tr><td><code>06-dona-ora.json</code></td><td>Pagina</td><td>Donazione: PayPal, bonifico, 5×1000</td></tr>
+<tr><td><code>07-blog.json</code></td><td>Pagina</td><td>Blog: tutti gli articoli, 12 per pagina, con filtri per categoria e numeri di pagina</td></tr>
+<tr><td><code>10-intestazione.json</code></td><td>Header</td><td>Logo, nome, menu (a tendina su tablet e telefono), pulsante Sostienici; resta in alto quando si scorre</td></tr>
+<tr><td><code>11-pie-di-pagina.json</code></td><td>Footer</td><td>Dati dell'associazione, contatti, trasparenza, anno aggiornato da solo</td></tr>
+<tr><td><code>12-articolo.json</code></td><td>Articolo singolo</td><td>Data e categorie, titolo, immagine in evidenza, testo, articolo precedente e successivo, “Leggi anche”</td></tr>
+<tr><td><code>13-archivio.json</code></td><td>Archivio</td><td>Pagine di categoria (News, Eventi, …) e risultati di ricerca</td></tr>
+<tr><td><code>14-scheda-carosello.json</code></td><td>Elemento loop</td><td>La singola slide del carosello in home: immagine in evidenza e titolo dell'articolo</td></tr>
+</table>
+<p class="piccolo">Nella cartella <code>elementor/sorgenti/</code> c'è <code>genera.py</code>, lo script che produce i JSON. Serve solo se vuoi rigenerarli con un'altra configurazione: non va caricato sul sito.</p>
+</section>
+
+<section class="sezione">
+<h2>2. Prima di iniziare</h2>
+<ol>
+  <li><strong>Backup.</strong> Fai un backup completo (file e database) dal pannello dell'hosting o con un plugin come UpdraftPlus.</li>
+  <li><strong>Aggiorna</strong> WordPress all'ultima versione e verifica che il PHP sia 8.1 o superiore (Strumenti › Salute del sito).</li>
+  <li><strong>Installa e attiva</strong>, in quest'ordine:
+    <ul>
+      <li><strong>Hello Elementor</strong> (Aspetto › Temi › Aggiungi). È il tema leggero su cui girano i modelli.</li>
+      <li><strong>Elementor</strong> (Plugin › Aggiungi nuovo), versione 4.4 o successiva.</li>
+      <li><strong>Pro Elements</strong>: non è nella directory ufficiale. Si scarica dal sito del progetto (proelements.org) e si carica da Plugin › Aggiungi nuovo › Carica plugin. Serve per intestazione, piè di pagina, blog, carosello e modulo.</li>
+    </ul>
+  </li>
+  <li><strong>Attiva il tema Hello Elementor.</strong> Il tema “aliante” consegnato in precedenza va lasciato installato ma inattivo: i due sistemi sono alternativi.</li>
+  <li><strong>Impostazioni di Elementor</strong> (Elementor › Impostazioni):
+    <ul>
+      <li>scheda <span class="percorso">Generale</span>: spunta <em>Disattiva i colori predefiniti</em> e <em>Disattiva i font predefiniti</em>;</li>
+      <li>scheda <span class="percorso">Prestazioni</span>: <em>Carica Google Fonts in locale</em> su <strong>Attivo</strong> (i caratteri vengono serviti dal sito e non da Google: necessario per il GDPR);</li>
+      <li>scheda <span class="percorso">Funzionalità</span>: lascia attivi <em>Contenitori</em> e <em>Loop</em> (in Elementor 4 lo sono già).</li>
+    </ul>
+  </li>
+  <li><strong>Lingua.</strong> In Impostazioni › Generali la lingua deve essere <em>Italiano</em>: così le date di articoli e blog escono in italiano (“5 novembre 2026”).</li>
+</ol>
+<div class="box"><strong>Dove si trovano le Impostazioni sito</strong>Apri una pagina qualsiasi con <em>Modifica con Elementor</em>, poi clicca l'icona in alto a sinistra (☰ o logo Elementor) › <strong>Impostazioni sito</strong>. Le sezioni 3, 4 e 5 di questo documento si fanno tutte lì. Alla fine clicca <strong>Salva modifiche</strong>.</div>
+
+</section>
+
+<section class="sezione">
+<h2>3. Impostazioni sito: colori</h2>
+<p><span class="percorso">Impostazioni sito › Colori globali.</span> I quattro “colori di sistema” vanno sovrascritti; gli altri cinque si aggiungono con <em>Aggiungi colore</em>. I nomi sono quelli che compariranno nei menu di Elementor. Tutte le combinazioni testo/sfondo usate rispettano il contrasto minimo WCAG AA (4,5:1).</p>
+<table>
+<tr><th style="width:24%">Colore di sistema</th><th style="width:30%">Nome</th><th style="width:16%">Codice</th><th>Dove si usa</th></tr>
+<tr><td>Primary</td><td><span class="camp" style="background:#16324F"></span>Blu notte (principale)</td><td><code>#16324F</code></td><td>Titoli, testi, sfondo della sezione Sostienici, contorni</td></tr>
+<tr><td>Secondary</td><td><span class="camp" style="background:#B23A2E"></span>Rosso (azioni)</td><td><code>#B23A2E</code></td><td>Pulsanti, numeri importanti (codice fiscale), “Leggi tutto”</td></tr>
+<tr><td>Text</td><td><span class="camp" style="background:#16324F"></span>Testo</td><td><code>#16324F</code></td><td>Testo normale</td></tr>
+<tr><td>Accent</td><td><span class="camp" style="background:#F2B83B"></span>Giallo sole (dettagli)</td><td><code>#F2B83B</code></td><td>Piccoli dettagli su sfondo scuro</td></tr>
+</table>
+<table>
+<tr><th style="width:24%">Colore personalizzato</th><th style="width:30%">Nome</th><th style="width:16%">Codice</th><th>Dove si usa</th></tr>
+<tr><td>1</td><td><span class="camp" style="background:#DCEBF2"></span>Cielo (sfondi)</td><td><code>#DCEBF2</code></td><td>Sfondo delle testate di pagina, dell'apertura e del piè di pagina</td></tr>
+<tr><td>2</td><td><span class="camp" style="background:#EEF5F9"></span>Cielo chiaro (riquadri)</td><td><code>#EEF5F9</code></td><td>Riquadri, fasce alterne, etichette delle categorie</td></tr>
+<tr><td>3</td><td><span class="camp" style="background:#24486D"></span>Blu medio (sottotitoli)</td><td><code>#24486D</code></td><td>Sottotitoli e testi secondari</td></tr>
+<tr><td>4</td><td><span class="camp" style="background:#4A5B6C"></span>Grigio (note)</td><td><code>#4A5B6C</code></td><td>Note, didascalie, date</td></tr>
+<tr><td>5</td><td><span class="camp" style="background:#8F2C22"></span>Rosso scuro (passaggio mouse)</td><td><code>#8F2C22</code></td><td>Pulsanti al passaggio del mouse</td></tr>
+</table>
+</section>
+
+<section class="sezione">
+<h2>4. Impostazioni sito: caratteri e testi</h2>
+<h3>Caratteri globali</h3>
+<p><span class="percorso">Impostazioni sito › Caratteri globali.</span> Sovrascrivi i quattro caratteri di sistema. Entrambe le famiglie sono Google Fonts gratuite e si scelgono dal menu “Famiglia”.</p>
+<table>
+<tr><th style="width:22%">Carattere di sistema</th><th style="width:22%">Nome</th><th style="width:26%">Famiglia e peso</th><th>Dimensione e interlinea</th></tr>
+<tr><td>Primary</td><td>Titoli</td><td>Corben, 700</td><td>lascia vuoto (la decide il livello H1–H6)</td></tr>
+<tr><td>Secondary</td><td>Sottotitoli</td><td>Corben, 400</td><td>lascia vuoto</td></tr>
+<tr><td>Text</td><td>Testo</td><td>Atkinson Hyperlegible, 400</td><td>18 px (telefono 17 px), interlinea 1,6 em</td></tr>
+<tr><td>Accent</td><td>Pulsanti ed etichette</td><td>Atkinson Hyperlegible, 700</td><td>17 px, interlinea 1,2 em, decorazione: <strong>nessuna</strong></td></tr>
+</table>
+<p class="piccolo">Le dimensioni per tablet e telefono si impostano cliccando l'icona del dispositivo accanto al campo.</p>
+
+<h3>Tipografia</h3>
+<p><span class="percorso">Impostazioni sito › Tipografia.</span></p>
+<table>
+<tr><th style="width:22%">Voce</th><th>Valori</th></tr>
+<tr><td>Corpo</td><td>Colore <code>#16324F</code> · Atkinson Hyperlegible 400 · 18 px (telefono 17 px) · interlinea 1,6 em · spaziatura paragrafi 16 px</td></tr>
+<tr><td>Link</td><td>Colore <code>#16324F</code> · al passaggio del mouse <code>#B23A2E</code> · decorazione <strong>sottolineato</strong> (i link nel testo devono restare riconoscibili anche senza colore)</td></tr>
+</table>
+<p>Titoli (tutti peso 700, colore <code>#16324F</code>):</p>
+<table>
+<tr><th>Livello</th><th>Famiglia</th><th>Computer</th><th>Tablet</th><th>Telefono</th><th>Interlinea</th></tr>
+<tr><td>H1</td><td>Corben</td><td>52 px</td><td>42 px</td><td>34 px</td><td>1,1 em</td></tr>
+<tr><td>H2</td><td>Corben</td><td>36 px</td><td>30 px</td><td>26 px</td><td>1,2 em</td></tr>
+<tr><td>H3</td><td>Corben</td><td>22 px</td><td>21 px</td><td>20 px</td><td>1,25 em</td></tr>
+<tr><td>H4</td><td>Corben</td><td>19 px</td><td>18 px</td><td>18 px</td><td>1,3 em</td></tr>
+<tr><td>H5</td><td>Atkinson Hyperlegible</td><td>17 px</td><td>17 px</td><td>16 px</td><td>1,3 em</td></tr>
+<tr><td>H6</td><td>Atkinson Hyperlegible</td><td>16 px</td><td>16 px</td><td>15 px</td><td>1,3 em</td></tr>
+</table>
+<div class="box"><strong>Perché basta cambiare qui</strong>Nessun widget dei modelli contiene il nome di un carattere o il codice dei colori principali: famiglia, peso e colore vengono sempre dai caratteri e colori globali. I titoli normali prendono anche la dimensione da questa tabella (cambi H2 qui e cambiano tutti gli H2). Pochi elementi hanno solo una dimensione propria, per rispettare il disegno: il titolo grande della home, i titoli delle schede articolo, i testi piccoli di note e piè di pagina. È stato provato: cambiando nel kit il colore principale e il carattere dei titoli, cambiano su tutte le pagine, intestazione, piè di pagina, articoli e archivi compresi.</div>
+</section>
+
+<section class="sezione">
+<h2>5. Impostazioni sito: pulsanti, moduli, layout</h2>
+<h3>Pulsanti</h3>
+<p><span class="percorso">Impostazioni sito › Pulsanti.</span></p>
+<table>
+<tr><th style="width:30%">Voce</th><th>Valore</th></tr>
+<tr><td>Tipografia</td><td>Atkinson Hyperlegible 700, 17 px, decorazione nessuna</td></tr>
+<tr><td>Normale</td><td>Testo <code>#FFFFFF</code> · sfondo <code>#B23A2E</code></td></tr>
+<tr><td>Passaggio del mouse</td><td>Testo <code>#FFFFFF</code> · sfondo <code>#8F2C22</code></td></tr>
+<tr><td>Raggio bordo</td><td>999 px (pulsante a pillola)</td></tr>
+<tr><td>Spaziatura interna</td><td>14 px sopra e sotto · 24 px a destra e sinistra (scollega i valori)</td></tr>
+</table>
+<p class="piccolo">I pulsanti “a contorno” (es. “Diventa volontario”, i filtri del blog) e quelli chiari su sfondo blu partono da questi valori e cambiano solo sfondo e bordo, con i colori globali.</p>
+
+<h3>Campi modulo</h3>
+<p><span class="percorso">Impostazioni sito › Campi modulo.</span></p>
+<table>
+<tr><th style="width:30%">Voce</th><th>Valore</th></tr>
+<tr><td>Etichetta</td><td>Colore <code>#16324F</code></td></tr>
+<tr><td>Campo</td><td>Atkinson Hyperlegible · testo <code>#16324F</code> · sfondo <code>#FFFFFF</code></td></tr>
+<tr><td>Bordo</td><td>Pieno, 2 px, <code>#8BA3B8</code>, raggio 6 px</td></tr>
+<tr><td>Focus</td><td>Bordo <code>#16324F</code></td></tr>
+</table>
+
+<h3>Layout</h3>
+<p><span class="percorso">Impostazioni sito › Layout.</span></p>
+<table>
+<tr><th style="width:30%">Voce</th><th>Valore</th></tr>
+<tr><td>Larghezza contenuto</td><td>1232 px</td></tr>
+<tr><td>Spaziatura interna dei contenitori</td><td>0 su tutti i lati (i margini laterali sono già nei modelli: 40 px computer, 32 px tablet, 16 px telefono)</td></tr>
+<tr><td>Spazio tra i widget</td><td>16 px</td></tr>
+<tr><td>Punti di interruzione</td><td>lascia quelli predefiniti: telefono fino a 767 px, tablet fino a 1024 px</td></tr>
+</table>
+
+<h3>Identità del sito</h3>
+<p><span class="percorso">Impostazioni sito › Identità del sito.</span> Nome: <code>Associazione L'Aliante</code>. Logo: il logo “25 anni” già presente nella libreria media (<code>Aliante-25-logo.jpg</code>). Icona del sito: lo stesso logo o una versione quadrata 512×512.</p>
+
+<h3>Tema Hello Elementor</h3>
+<p><span class="percorso">Impostazioni sito › Impostazioni Hello Elementor</span> (o <em>Intestazione e piè di pagina</em>): disattiva intestazione e piè di pagina del tema, perché li sostituiscono i modelli del Theme Builder.</p>
+</section>
+
+<section class="sezione">
+<h2>6. Importare i modelli</h2>
+<ol>
+  <li>Vai in <span class="percorso">Modelli › Modelli salvati</span> e clicca <strong>Importa modelli</strong> in alto.</li>
+  <li>Importa <strong>per primo</strong> <code>14-scheda-carosello.json</code>: la home lo richiama.</li>
+  <li>Importa poi gli altri 11 file, uno alla volta (oppure tutti insieme in un file .zip).</li>
+  <li>Quando Elementor chiede se importare anche le impostazioni del kit, rispondi <strong>No</strong>: i file contengono solo il contenuto, le impostazioni le hai già fatte a mano nelle sezioni 3–5.</li>
+</ol>
+<p>Ogni modello compare con il prefisso <strong>“Aliante –”</strong>. I modelli di tipo Header, Footer, Articolo singolo, Archivio ed Elemento loop finiscono nel Theme Builder; quelli di tipo Pagina restano in “Modelli salvati”.</p>
+<div class="box att"><strong>Immagini segnaposto</strong>Durante l'importazione Elementor salva nella libreria media un'immagine grigia “placeholder” per ogni foto ancora da scegliere. È normale: si cancellano alla fine (sezione 12).</div>
+
+<h2 style="margin-top:12pt">7. Le pagine</h2>
+<p>Per ogni pagina della tabella: aprila con <strong>Modifica con Elementor</strong>, svuota il contenuto esistente, clicca l'icona della cartella (<em>Aggiungi modello</em>) › <strong>I miei modelli</strong> › <em>Inserisci</em> sul modello giusto. Poi, nell'ingranaggio <strong>Impostazioni pagina</strong> in basso a sinistra:</p>
+<ul>
+  <li><strong>Layout pagina</strong>: <em>Elementor Larghezza piena</em> (mantiene intestazione e piè di pagina);</li>
+  <li><strong>Nascondi titolo</strong>: sì (il titolo è già dentro il modello, come H1).</li>
+</ul>
+<table>
+<tr><th style="width:28%">Modello</th><th style="width:28%">Pagina</th><th>Indirizzo</th></tr>
+<tr><td>Aliante – Home</td><td>Home</td><td><code>/</code></td></tr>
+<tr><td>Aliante – Chi siamo</td><td>Chi siamo</td><td><code>/chi-siamo/</code></td></tr>
+<tr><td>Aliante – Attività</td><td>Attività</td><td><code>/attivita/</code></td></tr>
+<tr><td>Aliante – Contatti</td><td>Contatti</td><td><code>/contatti/</code></td></tr>
+<tr><td>Aliante – Sostienici</td><td>Sostienici!</td><td><code>/sostienici-2/</code></td></tr>
+<tr><td>Aliante – Dona ora</td><td>Dona ora (figlia di Sostienici)</td><td><code>/sostienici-2/dona-ora/</code></td></tr>
+<tr><td>Aliante – Blog</td><td><strong>nuova</strong> pagina “News ed eventi”</td><td><code>/blog/</code> (slug da impostare a mano)</td></tr>
+</table>
+<p>Gli indirizzi sono quelli già esistenti sul sito: i link interni dei modelli puntano lì. Se cambi uno slug, aggiorna i link che lo richiamano (sono elencati nella sezione 14).</p>
+<p><span class="percorso">Impostazioni › Lettura</span>: “La homepage mostra” = <em>Una pagina statica</em>, Homepage = <strong>Home</strong>. Lascia vuota la voce “Pagina articoli”: il blog è la pagina Elementor <code>/blog/</code>. <span class="percorso">Impostazioni › Permalink</span>: <em>Nome articolo</em>.</p>
+</section>
+
+<section class="sezione">
+<h2>8. Theme Builder</h2>
+<p><span class="percorso">Modelli › Theme Builder.</span> Per ogni modello clicca <em>Modifica condizioni</em> (o pubblica e imposta le condizioni quando richiesto):</p>
+<table>
+<tr><th style="width:32%">Modello</th><th style="width:20%">Tipo</th><th>Condizione</th></tr>
+<tr><td>Aliante – Intestazione</td><td>Header</td><td>Includi › <strong>Intero sito</strong></td></tr>
+<tr><td>Aliante – Piè di pagina</td><td>Footer</td><td>Includi › <strong>Intero sito</strong></td></tr>
+<tr><td>Aliante – Articolo</td><td>Articolo singolo</td><td>Includi › Articoli › <strong>Tutti gli articoli</strong></td></tr>
+<tr><td>Aliante – Archivio</td><td>Archivio</td><td>Includi › <strong>Tutti gli archivi</strong> (categorie, date, ricerca)</td></tr>
+<tr><td>Aliante – Scheda carosello</td><td>Elemento loop</td><td>nessuna condizione: è usato dentro la home</td></tr>
+</table>
+<p>Dopo aver impostato le condizioni: <span class="percorso">Elementor › Strumenti › Rigenera file e dati</span>, poi svuota la cache di eventuali plugin di cache.</p>
+
+<h2 style="margin-top:12pt">9. Home: il carosello degli eventi</h2>
+<ol>
+  <li>Apri la Home con Elementor e clicca il widget <strong>Carosello loop</strong> sotto l'apertura.</li>
+  <li>In <em>Contenuto › Layout › Scegli un modello</em> seleziona <strong>Aliante – Scheda carosello</strong>.</li>
+  <li>In <em>Query</em> controlla che la categoria inclusa sia <strong>home</strong> (vedi sezione 11). Il carosello mostra gli ultimi 4 articoli di quella categoria; si scorre con le frecce o trascinando col dito, e sotto c'è il contatore “1 / 4”. Ogni slide porta all'articolo.</li>
+</ol>
+<p>Le immagini in evidenza degli articoli della categoria home dovrebbero essere banner <strong>1170×399 px</strong> (come quelli attuali): il carosello le mostra a tutta larghezza alte 393 px su computer, 280 px su tablet e 124 px su telefono, ritagliando al centro se la proporzione è diversa.</p>
+
+<h2 style="margin-top:12pt">10. Menu</h2>
+<p><span class="percorso">Aspetto › Menu</span>, menu “principale”. Etichette consigliate, brevi perché stiano su una riga: <strong>Chi siamo · Attività · Eventi · News · Amici · Contatti</strong>, con le sottovoci attuali. Togli dal menu le voci “Sostienici!” e “Dona ora”: nell'intestazione c'è già il pulsante rosso <strong>Sostienici</strong>, ripeterle affolla la barra.</p>
+<p>Nell'intestazione (Theme Builder › Aliante – Intestazione) controlla che il widget <em>Menu</em> abbia selezionato il menu <strong>principale</strong>. Il menu diventa “a panino” (☰) sotto i 1024 px.</p>
+</section>
+
+<section class="sezione">
+<h2>11. Blog e categorie</h2>
+<p>Tutte le liste di articoli sono widget <strong>Articoli</strong> e <strong>Articoli d'archivio</strong> di Pro Elements, che leggono gli articoli dal database: un articolo nuovo compare da solo, senza toccare le pagine.</p>
+<table>
+<tr><th style="width:30%">Dove</th><th style="width:32%">Widget</th><th>Cosa mostra</th></tr>
+<tr><td>Home › carosello</td><td>Carosello loop</td><td>4 articoli più recenti della categoria <strong>home</strong></td></tr>
+<tr><td>Home › News dall'Aliante</td><td>Articoli (classico)</td><td>2 articoli più recenti della categoria <strong>news</strong></td></tr>
+<tr><td>Blog</td><td>Articoli (schede)</td><td>tutti gli articoli, 12 per pagina, con numeri di pagina</td></tr>
+<tr><td>Articolo › Leggi anche</td><td>Articoli (schede)</td><td>3 articoli della stessa categoria (se non ce ne sono, i più recenti)</td></tr>
+<tr><td>Archivio categoria</td><td>Articoli d'archivio</td><td>gli articoli della categoria aperta, 12 per pagina</td></tr>
+</table>
+<p>I filtri sopra il blog portano alle pagine di categoria: <code>/category/news/</code>, <code>/category/eventi/</code>, <code>/category/fratelli/</code> (Conosci mio fratello) e la pagina <code>/i-notiziari-di-aliante/</code>.</p>
+<div class="box att"><strong>Se il carosello o le news in home restano vuoti</strong>I modelli cercano le categorie per numero interno (home = 14, news = 3, eventi = 2, fratelli = 13, quelli del sito attuale). Se i numeri fossero diversi, apri il widget › <em>Query</em> › <em>Includi › Termine</em>, togli la voce e scegli di nuovo la categoria dal menu. Basta farlo una volta.</div>
+
+<h2 style="margin-top:12pt">12. Le foto: sostituire i segnaposto</h2>
+<p>I modelli hanno <strong>22 segnaposto grigi</strong>, già con le dimensioni giuste per computer, tablet e telefono: basta cliccarli e scegliere la foto. Il testo alternativo è già scritto: aggiornalo descrivendo la foto scelta (serve a chi usa lettori di schermo).</p>
+<table>
+<tr><th style="width:22%">Pagina</th><th style="width:12%">Quante</th><th>Dove e formato consigliato</th></tr>
+<tr><td>Home</td><td>3</td><td>I tre riquadri Chi siamo / Le attività / Il sogno. Orizzontali, almeno 800×500 px.</td></tr>
+<tr><td>Chi siamo</td><td>1</td><td>Accanto alla storia. Orizzontale, almeno 1200×800 px.</td></tr>
+<tr><td>Attività</td><td>6 + 12</td><td>Una foto per ogni scheda attività (orizzontale, 800×500) e 12 foto per la galleria (quadrate o orizzontali, almeno 600 px).</td></tr>
+</table>
+<p>Le altre immagini (logo, immagini in evidenza degli articoli, carosello) sono dinamiche e si aggiornano da sole. Carica le foto già ridimensionate (lato lungo 1600–2000 px, JPEG qualità 80) per non appesantire il sito.</p>
+<p><strong>Alla fine</strong>: in <span class="percorso">Media › Libreria</span> cerca “placeholder” e cancella definitivamente le immagini grigie create dall'importazione.</p>
+</section>
+
+<section class="sezione">
+<h2>13. Modulo contatti</h2>
+<p>Il modulo della pagina Contatti è il widget <strong>Modulo</strong> di Pro Elements. Campi: nome e cognome, email, telefono (facoltativo), “Ti scriviamo per” (Informazioni sulle attività, Diventare volontario, Donazioni e 5x1000, Altro), messaggio e consenso privacy obbligatorio con link all'informativa iubenda già usata dal sito.</p>
+<table>
+<tr><th style="width:32%">Impostazione</th><th>Valore già inserito</th></tr>
+<tr><td>Azioni dopo l'invio</td><td>Email + Raccolta invii (gli invii restano anche in <span class="percorso">Elementor › Invii</span>)</td></tr>
+<tr><td>Destinatario</td><td><code>ass.aliante@libero.it</code></td></tr>
+<tr><td>Oggetto</td><td>[Sito] Nuovo messaggio dal modulo contatti</td></tr>
+<tr><td>Rispondi a</td><td>l'email di chi scrive (basta premere “Rispondi”)</td></tr>
+<tr><td>Messaggio di conferma</td><td>Grazie, il tuo messaggio è arrivato. Ti risponderemo il prima possibile.</td></tr>
+<tr><td>Messaggio di errore</td><td>Il messaggio non è stato inviato. Riprova o scrivici a ass.aliante@libero.it.</td></tr>
+</table>
+<ol>
+  <li><strong>Invio affidabile.</strong> Installa <em>WP Mail SMTP</em> (o il plugin SMTP del tuo hosting) e configuralo con una casella del dominio, ad esempio <code>sito@associazione-aliante.it</code>. Senza SMTP le email del sito finiscono spesso nello spam di Libero.</li>
+  <li><strong>Mittente.</strong> Nel widget › <em>Email › Email mittente</em> metti la stessa casella usata per lo SMTP.</li>
+  <li><strong>Prova.</strong> Invia un messaggio di prova e controlla che arrivi e che compaia in Elementor › Invii.</li>
+  <li><strong>Antispam (facoltativo).</strong> In <span class="percorso">Elementor › Impostazioni › Integrazioni</span> inserisci le chiavi reCAPTCHA v3 e aggiungi il campo reCAPTCHA al modulo, oppure aggiungi il campo <em>Honeypot</em> (invisibile, nessuna chiave).</li>
+</ol>
+<div class="box"><strong>Privacy</strong>Aggiorna l'informativa privacy indicando che i dati del modulo vengono salvati nel sito (Elementor › Invii) e inviati via email; stabilisci ogni quanto cancellare gli invii vecchi.</div>
+</section>
+
+<section class="sezione">
+<h2>14. Controlli finali</h2>
+<p>Prima della consegna i modelli sono stati importati in un WordPress di prova (WordPress 7.1, Elementor 4.4.3, Pro Elements, Hello Elementor) con gli articoli e le immagini reali del sito, e controllati in automatico su 9 pagine × 3 dispositivi (computer 1280 px, tablet 820 px, telefono 390 px):</p>
+<div class="box ok"><strong>Esito: nessun problema trovato</strong>Nessuno scorrimento orizzontale, nessun testo sovrapposto o tagliato, nessun link vuoto, un solo H1 per pagina, nessun errore JavaScript. Tutti i 73 link controllati rispondono correttamente (pagine interne, PDF dello statuto, PayPal, Facebook, email e telefono).</div>
+<p>Link interni usati dai modelli, da verificare dopo il montaggio:</p>
+<p class="piccolo"><code>/</code> · <code>/chi-siamo/</code> · <code>/attivita/</code> · <code>/contatti/</code> · <code>/sostienici-2/</code> · <code>/sostienici-2/dona-ora/</code> · <code>/blog/</code> · <code>/category/news/</code> · <code>/category/eventi/</code> · <code>/category/fratelli/</code> · <code>/i-notiziari-di-aliante/</code> · <code>/amministrazione-trasparente/</code> · le sottopagine di Chi siamo e Attività · statuto PDF in <code>/wp-content/uploads/</code> · privacy su iubenda.com</p>
+<p>Lista da spuntare sul sito vero:</p>
+<ul class="check">
+  <li>Le Impostazioni sito corrispondono alle tabelle delle sezioni 3–5</li>
+  <li>Intestazione e piè di pagina compaiono su tutte le pagine, articoli e categorie</li>
+  <li>Il carosello in home mostra 4 eventi e scorre</li>
+  <li>“News dall'Aliante” in home mostra 2 articoli</li>
+  <li>Il blog mostra 12 articoli e i numeri di pagina funzionano</li>
+  <li>Un articolo qualsiasi mostra immagine, testo, precedente/successivo e “Leggi anche”</li>
+  <li>Il menu a panino si apre e chiude su telefono</li>
+  <li>Il modulo contatti invia l'email (anche in Elementor › Invii)</li>
+  <li>I pulsanti PayPal aprono la pagina di donazione corretta</li>
+  <li>Tutte le foto segnaposto sono sostituite e le immagini “placeholder” cancellate</li>
+  <li>Elementor › Strumenti › Rigenera file e dati, poi cache svuotata</li>
+</ul>
+
+<h2 style="margin-top:12pt">15. Note e limiti</h2>
+<ul>
+  <li><strong>Negozio.</strong> L'associazione non vende prodotti, quindi non c'è una pagina shop. Le donazioni passano dai pulsanti PayPal già esistenti.</li>
+  <li><strong>Slide 5×1000.</strong> Il vecchio carosello aveva una slide fissa del 5×1000. Il nuovo mostra solo articoli; il 5×1000 è in evidenza nella sezione Sostienici della home e nella pagina Dona ora. Per riaverlo nel carosello basta un articolo nella categoria home con il banner come immagine in evidenza.</li>
+  <li><strong>Pulsanti “copia”</strong> per IBAN e codice fiscale non sono possibili senza codice personalizzato: i numeri sono scritti in grande e si selezionano facilmente.</li>
+  <li><strong>Pro Elements</strong> non riceve aggiornamenti automatici dalla directory di WordPress: controlla periodicamente le nuove versioni sul sito del progetto.</li>
+</ul>
+</section>
+
+</body>
+</html>
